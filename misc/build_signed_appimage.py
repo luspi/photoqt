@@ -144,6 +144,7 @@ client = docker.from_env()
 # start ubuntu:noble image
 container = client.containers.run(
     "ubuntu:noble",
+    environment={"QT_INSTALLER_JWT_TOKEN": os.environ.get("QT_INSTALLER_JWT_TOKEN")},
     command=["bash", "-c", docker_script],
     volumes={
         os.path.abspath("appimage-build"): {
