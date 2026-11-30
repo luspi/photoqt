@@ -45,7 +45,7 @@ SystemTrayIcon {
         MenuItem {
             text: "Quit PhotoQt"
             onTriggered:
-                PQCNotify.photoQtQuit()
+                Qt.quit()
         }
 
         Component.onCompleted:

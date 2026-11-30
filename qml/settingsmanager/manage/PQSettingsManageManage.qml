@@ -185,7 +185,7 @@ PQSetting {
                 if(PQCScriptsConfig.importConfigFrom("")) {
                     PQCScriptsConfig.inform(qsTranslate("settingsmanager", "Restart required"),
                                             qsTranslate("settingsmanager", "The backup file passed a validation check. PhotoQt needs to be restarted for the import to complete.."))
-                    PQCNotify.photoQtQuit()
+                    Qt.quit()
                 } else {
                     PQCScriptsConfig.inform(qsTranslate("settingsmanager", "Import failed"),
                                             qsTranslate("settingsmanager", "The configuration could not be imported."))

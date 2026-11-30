@@ -121,7 +121,6 @@ Q_SIGNALS:
     void windowTitleOverride(QString title);
     void windowStartSystemMove();
     void windowStartSystemResize(int edge);
-    void photoQtQuit();
 
     // some image signals
     void enterPhotoSphere();

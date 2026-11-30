@@ -1281,7 +1281,7 @@ Item {
 
         } else if(key === Qt.Key_Q && modifiers & Qt.ControlModifier) {
 
-            PQCNotify.photoQtQuit()
+            Qt.quit()
 
         } else {
 

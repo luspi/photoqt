@@ -419,7 +419,7 @@ ApplicationWindow {
 
         function onCmdQuit() : void {
             console.log("")
-            toplevel.quitPhotoQt()
+            Qt.quit()
         }
 
         function onCmdToggle() : void {
@@ -484,10 +484,6 @@ ApplicationWindow {
             toplevel.startSystemResize(edge)
         }
 
-        function onPhotoQtQuit() {
-            toplevel.quitPhotoQt()
-        }
-
     }
 
     // this reacts to changes to which screen the window is displayed on
@@ -517,10 +513,6 @@ ApplicationWindow {
         } else {
             close.accepted = true
         }
-    }
-
-    function quitPhotoQt() {
-        Qt.quit()
     }
 
     /*************************************************/

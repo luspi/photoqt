@@ -604,7 +604,7 @@ Item {
             // interface functions
 
             case "__quit":
-                PQCNotify.photoQtQuit()
+                Qt.quit()
                 break
             case "__close":
                 PQCNotify.windowClose()
