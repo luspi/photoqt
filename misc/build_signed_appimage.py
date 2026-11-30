@@ -14,6 +14,7 @@ parser.add_argument('--no-cleanup', action='store_true')
 parser.add_argument("--key", default="56DF498D0D53A1C4")
 parser.add_argument("--workspace", default="appimage-build")
 parser.add_argument("--output", default="./")
+parser.add_argument("--git-tag", default="")
 args = parser.parse_args()
 
 # ensure the workspace is a SUBFOLDER
@@ -110,6 +111,9 @@ def get_recipe():
                 command = command.replace("PhotoQt-nightly.AppImage", "PhotoQt.AppImage")
                 command = command.replace("GPG_KEY_ID", args.key)
 
+                if args.git_tag != "":
+                    command = command.replace("git clone https://gitlab.com/lspies/photoqt-extensions", f"git clone -b {args.git_tag} https://gitlab.com/lspies/photoqt-extensions")
+
                 # record command
                 recipe.append(command)
 
@@ -133,7 +137,7 @@ docker_script = (
     "chmod 700 /root/.gnupg\n"
     "cp -a /mnt/host-gnupg/private-keys-v1.d/ /root/.gnupg/\n"
     "cp -a /mnt/host-gnupg/pubring.kbx /root/.gnupg/\n"
-    "git clone https://gitlab.com/lspies/photoqt.git /workspace/photoqt\n"
+    f"git clone{f' -b {args.git_tag}' if args.git_tag != "" else ""} https://gitlab.com/lspies/photoqt.git /workspace/photoqt\n"
     "cd /workspace/photoqt\n"
     + "\n".join(recipe)
 )
