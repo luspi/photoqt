@@ -499,21 +499,6 @@ ApplicationWindow {
         }
     }
 
-    function handleBeforeClosing() {
-
-        PQCFileFolderModel.advancedSortMainViewCANCEL()
-
-        if(PQCFileFolderModel.currentIndex > -1 && PQCSettings.interfaceRememberLastImage)
-            PQCScriptsConfig.setLastLoadedImage(PQCFileFolderModel.currentFile)
-        else
-            PQCScriptsConfig.deleteLastLoadedImage()
-
-        PQCScriptsFilesPaths.cleanupTemporaryFiles()
-
-        PQCScriptsOther.deleteScreenshots()
-
-    }
-
     onClosing: (close) => {
 
         PQCConstants.photoQtShuttingDown = true
@@ -531,12 +516,10 @@ ApplicationWindow {
             PQCConstants.photoQtShuttingDown = false
         } else {
             close.accepted = true
-            quitPhotoQt()
         }
     }
 
     function quitPhotoQt() {
-        handleBeforeClosing()
         Qt.quit()
     }
 

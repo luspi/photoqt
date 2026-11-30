@@ -94,6 +94,7 @@ public:
     bool getInterfacePopoutMapExplorerNonModal() { return m_interfacePopoutMapExplorerNonModal; }
     bool getInterfacePopoutSettingsManagerNonModal() { return m_interfacePopoutSettingsManagerNonModal; }
     bool getInterfacePopoutWhenWindowIsSmall() { return m_interfacePopoutWhenWindowIsSmall; }
+    bool getInterfaceRememberLastImage() { return m_interfaceRememberLastImage; }
     bool getMetadataAutoRotation() { return m_metadataAutoRotation; }
     bool getThumbnailsCache() { return m_thumbnailsCache; }
     bool getThumbnailsCacheBaseDirDefault() { return m_thumbnailsCacheBaseDirDefault; }
@@ -415,6 +416,12 @@ public:
                         m_interfacePopoutWhenWindowIsSmall = value.toInt();
                         Q_EMIT interfacePopoutWhenWindowIsSmallChanged();
                     }
+                } else if(table == "interface" && name == "RememberLastImage") {
+                    const bool val = value.toInt();
+                    if(m_interfaceRememberLastImage != val) {
+                        m_interfaceRememberLastImage = value.toInt();
+                        Q_EMIT interfaceRememberLastImageChanged();
+                    }
                 } else if(table == "metadata" && name == "AutoRotation") {
                     const bool val = value.toInt();
                     if(m_metadataAutoRotation != val) {
@@ -539,6 +546,7 @@ private:
         m_interfacePopoutMapExplorerNonModal = false;
         m_interfacePopoutSettingsManagerNonModal = false;
         m_interfacePopoutWhenWindowIsSmall = true;
+        m_interfaceRememberLastImage = false;
         m_metadataAutoRotation = true;
         m_thumbnailsCache = true;
         m_thumbnailsCacheBaseDirDefault = true;
@@ -601,6 +609,7 @@ private:
     bool m_interfacePopoutMapExplorerNonModal;
     bool m_interfacePopoutSettingsManagerNonModal;
     bool m_interfacePopoutWhenWindowIsSmall;
+    bool m_interfaceRememberLastImage;
     bool m_metadataAutoRotation;
     bool m_thumbnailsCache;
     bool m_thumbnailsCacheBaseDirDefault;
@@ -658,6 +667,7 @@ Q_SIGNALS:
     void interfacePopoutFileDialogNonModalChanged();
     void interfacePopoutSettingsManagerNonModalChanged();
     void interfaceBackgroundImageScreenshotChanged();
+    void interfaceRememberLastImageChanged();
     void thumbnailsExcludeDropBoxChanged();
     void thumbnailsExcludeNextcloudChanged();
     void thumbnailsExcludeOwnCloudChanged();

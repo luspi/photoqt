@@ -64,6 +64,9 @@
 #include <pqc_settingscpp.h>
 #include <scripts/pqc_scriptslocalization.h>
 #include <scripts/pqc_scriptsimages.h>
+#include <scripts/pqc_scriptsfilespaths.h>
+#include <scripts/pqc_scriptsother.h>
+#include <pqc_filefoldermodelCPP.h>
 
 #if defined(PQMIMAGEMAGICK) || defined(PQMGRAPHICSMAGICK)
 #include <Magick++.h>
@@ -271,9 +274,16 @@ int main(int argc, char **argv) {
 
 // only one of them will be defined at a time
 #if defined(PQMGRAPHICSMAGICK) || defined(PQMIMAGEMAGICK)
+
+    QDir mt(QString("%1/magick-temp/").arg(PQCConfigFiles::get().CACHE_DIR()));
+    if(mt.mkdir(mt.absolutePath()))
+        qputenv("MAGICK_TEMPORARY_PATH", mt.absolutePath().toStdString());
+    else
+        qWarning() << "Unable to set custom temporary folder for ImageMagick:" << mt.absolutePath();
+
     // Initialise Magick as early as possible
     // this needs to happen BEFORE startup check as this might call into Magick
-    Magick::InitializeMagick(*argv);
+    Magick::MagickPlusPlusGenesis genesis(*argv);
 #endif
 
 #ifdef PQMDEVIL
@@ -289,6 +299,21 @@ int main(int argc, char **argv) {
         PQCScriptsLocalization::get().updateTranslation(PQCSettingsCPP::get().getInterfaceLanguage());
 
     /***************************************/
+
+    QObject::connect(&app, &QCoreApplication::aboutToQuit, []() {
+
+        PQCFileFolderModelCPP::get().advancedSortMainViewCANCEL();
+
+        if(PQCFileFolderModelCPP::get().getCurrentIndex() > -1 && PQCSettingsCPP::get().getInterfaceRememberLastImage())
+            PQCScriptsConfig::get().setLastLoadedImage(PQCFileFolderModelCPP::get().getCurrentFile());
+        else
+            PQCScriptsConfig::get().deleteLastLoadedImage();
+
+        PQCScriptsFilesPaths::get().cleanupTemporaryFiles();
+        PQCScriptsOther::get().deleteScreenshots();
+
+    });
+
 
     QQmlApplicationEngine engine;
 

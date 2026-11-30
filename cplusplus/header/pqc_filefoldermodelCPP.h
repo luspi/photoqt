@@ -86,6 +86,7 @@ private:
     QStringList m_entriesMainView;
 
 Q_SIGNALS:
+    void advancedSortMainViewCANCEL();
     void currentIndexChanged();
     void currentFileChanged();
     void countMainViewChanged();

@@ -181,6 +181,7 @@ PQCFileFolderModel::PQCFileFolderModel(QObject *parent) : QObject(parent) {
 
     // these are READ FROM PQCFileFolderModelCPP
     connect(&PQCFileFolderModelCPP::get(), &PQCFileFolderModelCPP::setFileInFolderMainView, this, [this](QString val) { setFileInFolderMainView(val); });
+    connect(&PQCFileFolderModelCPP::get(), &PQCFileFolderModelCPP::advancedSortMainViewCANCEL, this, [this]() { advancedSortMainViewCANCEL(); });
 
     /********************************************/
     /********************************************/

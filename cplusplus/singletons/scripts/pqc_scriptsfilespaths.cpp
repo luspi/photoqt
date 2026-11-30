@@ -764,6 +764,8 @@ QString PQCScriptsFilesPaths::handleAnimatedImagePathAndEncode(QString path) {
 
 void PQCScriptsFilesPaths::cleanupTemporaryFiles() {
 
+    qDebug() << "";
+
     QDir dir(PQCConfigFiles::get().CACHE_DIR() % "%1/animatedfiles");
     if(dir.exists())
         dir.removeRecursively();
@@ -781,6 +783,10 @@ void PQCScriptsFilesPaths::cleanupTemporaryFiles() {
         dir.removeRecursively();
 
     dir.setPath(PQCConfigFiles::get().CACHE_DIR() % "/screenshots/");
+    if(dir.exists())
+        dir.removeRecursively();
+
+    dir.setPath(PQCConfigFiles::get().CACHE_DIR() % "/magick-temp/");
     if(dir.exists())
         dir.removeRecursively();
 
