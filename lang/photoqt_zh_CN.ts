@@ -209,7 +209,7 @@ Used as in SETUP advanced sort. Please keep short</extracomment>
       <translation>恢复默认大小</translation>
     </message>
     <message>
-      <location filename="../qml/ongoing/PQThumbnails.qml" line="818"/>
+      <location filename="../qml/ongoing/PQThumbnails.qml" line="843"/>
       <source>Thumbnails</source>
       <translation>缩略图</translation>
     </message>
@@ -743,8 +743,8 @@ Used as in SETUP advanced sort. Please keep short</extracomment>
       <translation>尝试打开默认快捷键数据库失败。</translation>
     </message>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="654"/>
-      <location filename="../qml/other/PQShortcuts.qml" line="661"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="658"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="665"/>
       <source>navigation</source>
       <comment>Nothing found</comment>
       <translation>导航</translation>
@@ -1162,9 +1162,9 @@ Used as in SETUP advanced sort. Please keep short</extracomment>
     </message>
     <message>
       <location filename="../qml/elements/basics/PQButton.qml" line="145"/>
-      <location filename="../qml/elements/basics/PQButton.qml" line="237"/>
+      <location filename="../qml/elements/basics/PQButton.qml" line="243"/>
       <location filename="../qml/elements/basics/PQButtonIcon.qml" line="130"/>
-      <location filename="../qml/elements/basics/PQButtonIcon.qml" line="221"/>
+      <location filename="../qml/elements/basics/PQButtonIcon.qml" line="226"/>
       <source>Activate button</source>
       <translation>触发按钮</translation>
     </message>
@@ -1188,136 +1188,148 @@ Used as in SETUP advanced sort. Please keep short</extracomment>
     </message>
     <message>
       <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="50"/>
+      <source>Open the file browser at the specified folder.</source>
+      <extracomment>Command line option</extracomment>
+      <translation type="unfinished">Open the file browser at the specified folder.</translation>
+    </message>
+    <message>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="52"/>
+      <source>folder</source>
+      <extracomment>Command line option</extracomment>
+      <translation type="unfinished">folder</translation>
+    </message>
+    <message>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="54"/>
       <source>Shows PhotoQt from system tray.</source>
       <translation>从系统托盘唤醒 PhotoQt。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="52"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="56"/>
       <source>Hides PhotoQt to system tray.</source>
       <extracomment>Command line option</extracomment>
       <translation>隐藏 PhotoQt 到系统托盘。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="54"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="58"/>
       <source>Quit PhotoQt.</source>
       <translation>退出 PhotoQt。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="56"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="60"/>
       <source>Show/Hide PhotoQt.</source>
       <translation>显示/隐藏 PhotoQt。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="58"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="62"/>
       <source>Enable system tray icon.</source>
       <extracomment>Command line option</extracomment>
       <translation>启用系统托盘图标。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="60"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="64"/>
       <source>Disable system tray icon.</source>
       <extracomment>Command line option</extracomment>
       <translation>禁用系统托盘图标。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="62"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="66"/>
       <source>Start PhotoQt hidden to the system tray.</source>
       <extracomment>Command line option</extracomment>
       <translation>静默启动 PhotoQt 到系统托盘。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="64"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="68"/>
       <source>Simulate a shortcut sequence</source>
       <extracomment>Command line option</extracomment>
       <translation>模拟快捷键序列</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="66"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="70"/>
       <source>Change setting to specified value.</source>
       <extracomment>Command line option</extracomment>
       <translation>更改设置为指定值。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="68"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="72"/>
       <source>settingname:value</source>
       <extracomment>Command line option</extracomment>
       <translation>设置名:值</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="70"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="74"/>
       <source>Switch on debug messages.</source>
       <extracomment>Command line option</extracomment>
       <translation>打开调试信息。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="72"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="76"/>
       <source>Switch off debug messages.</source>
       <extracomment>Command line option</extracomment>
       <translation>关闭调试信息。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="74"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="78"/>
       <source>Export configuration to given filename.</source>
       <extracomment>Command line option</extracomment>
       <translation>导出配置到指定文件。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="76"/>
       <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="80"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="84"/>
       <source>filename</source>
       <extracomment>Command line option</extracomment>
       <translation>文件名</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="78"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="82"/>
       <source>Import configuration from given filename.</source>
       <extracomment>Command line option</extracomment>
       <translation>从指定文件导入配置。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="82"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="86"/>
       <source>Check the configuration and correct any detected issues.</source>
       <extracomment>Command line option</extracomment>
       <translation>检查配置并修复检测到的问题。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="84"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="88"/>
       <source>Reset default configuration.</source>
       <extracomment>Command line option</extracomment>
       <translation>重置默认配置。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="86"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="90"/>
       <source>Show configuration overview.</source>
       <extracomment>Command line option</extracomment>
       <translation>显示配置概览。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="88"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="92"/>
       <source>Launch with modern interface.</source>
       <extracomment>Command line option</extracomment>
       <translation>以现代风格界面启动。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="90"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="94"/>
       <source>Launch with integrated interface.</source>
       <extracomment>Command line option</extracomment>
       <translation>以原生风格界面启动。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="92"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="96"/>
       <source>Show the startup wizard.</source>
       <extracomment>Command line option</extracomment>
       <translation>显示启动向导。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="94"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="98"/>
       <source>Do not show the startup wizard.</source>
       <extracomment>Command line option</extracomment>
       <translation>跳过启动向导。</translation>
     </message>
     <message>
-      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="96"/>
+      <location filename="../cplusplus/other/pqc_commandlineparser.cpp" line="100"/>
       <source>Install specified extension.</source>
       <extracomment>Command line option</extracomment>
       <translation>安装指定扩展。</translation>
@@ -1326,27 +1338,27 @@ Used as in SETUP advanced sort. Please keep short</extracomment>
   <context>
     <name>configuration</name>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="239"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="243"/>
       <source>Reset PhotoQt to its default state.</source>
       <translation>将 PhotoQt 重置为默认状态。</translation>
     </message>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="240"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="244"/>
       <source>Do you want to reset PhotoQt to its default state? If you encounter any issues with your configuration, you should be able to fix it this way.</source>
       <translation>您确定要将 PhotoQt 重置为默认状态吗？如果您的配置出现异常，此操作通常可以修复问题。</translation>
     </message>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="241"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="245"/>
       <source>Warning: This step cannot be undone!</source>
       <translation>警告：此步骤无法撤销！</translation>
     </message>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="250"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="254"/>
       <source>Restart PhotoQt</source>
       <translation>重启 PhotoQt</translation>
     </message>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="251"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="255"/>
       <source>PhotoQt has been reset to its defaults and will need to be restarted.</source>
       <translation>PhotoQt 已重置为默认状态，需要重启。</translation>
     </message>
@@ -1507,85 +1519,83 @@ Used as in SETUP advanced sort. Please keep short</extracomment>
       <translation>位置：</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="99"/>
+      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="102"/>
       <source>Go backwards in history</source>
       <translation>返回到上一个浏览记录</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="105"/>
+      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="108"/>
       <source>Go forwards in history</source>
       <translation>前进到下一个浏览记录</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="111"/>
+      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="114"/>
       <source>Go up a level</source>
       <translation>跳转到上级目录</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="136"/>
+      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="145"/>
       <source>Show files as grid</source>
       <translation>以网格视图显示文件</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="149"/>
+      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="158"/>
       <source>Show files as list</source>
       <translation>以列表视图显示文件</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="162"/>
+      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="171"/>
       <source>Show files in masonry layout</source>
       <translation>以瀑布流视图显示文件</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="188"/>
+      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="197"/>
       <source>Settings</source>
       <translation>设置</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="249"/>
+      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="258"/>
       <source>Edit location</source>
       <extracomment>The location here is a folder path</extracomment>
       <translation>编辑路径</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="271"/>
+      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="285"/>
       <location filename="../qml/filedialog/parts/PQPlaces.qml" line="143"/>
       <source>virtual folder</source>
       <translation>虚拟文件夹</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="418"/>
+      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="432"/>
       <source>Navigate to this location</source>
       <extracomment>The location here is a folder path</extracomment>
       <translation>前往此位置</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="480"/>
+      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="493"/>
       <source>no subfolders found</source>
       <translation>未找到下级文件夹</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="681"/>
+      <location filename="../qml/filedialog/parts/PQBreadCrumbs.qml" line="702"/>
       <source>Click to edit location</source>
       <extracomment>The location here is a folder path</extracomment>
       <translation>点击编辑路径</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQFileView.qml" line="822"/>
+      <location filename="../qml/filedialog/parts/PQFileView.qml" line="821"/>
       <source>no supported files/folders found</source>
       <translation>未找到支持的文件/文件夹</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/fileviews/PQFileViewGrid.qml" line="457"/>
-      <location filename="../qml/filedialog/parts/fileviews/PQFileViewList.qml" line="424"/>
-      <location filename="../qml/filedialog/parts/fileviews/PQFileViewMasonry.qml" line="584"/>
+      <location filename="../qml/filedialog/parts/fileviews/PQFileViewGrid.qml" line="459"/>
+      <location filename="../qml/filedialog/parts/fileviews/PQFileViewList.qml" line="426"/>
       <source>%1 image</source>
       <translation>%1 张图片</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/fileviews/PQFileViewGrid.qml" line="457"/>
-      <location filename="../qml/filedialog/parts/fileviews/PQFileViewList.qml" line="424"/>
-      <location filename="../qml/filedialog/parts/fileviews/PQFileViewMasonry.qml" line="584"/>
+      <location filename="../qml/filedialog/parts/fileviews/PQFileViewGrid.qml" line="459"/>
+      <location filename="../qml/filedialog/parts/fileviews/PQFileViewList.qml" line="426"/>
       <source>%1 images</source>
       <translation>%1 张图片</translation>
     </message>
@@ -1745,17 +1755,17 @@ Used as in SETUP advanced sort. Please keep short</extracomment>
       <translation>显示图片信息提示</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQFileView.qml" line="823"/>
+      <location filename="../qml/filedialog/parts/PQFileView.qml" line="822"/>
       <source>folder does not exist</source>
       <translation>文件夹不存在</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQFileView.qml" line="1000"/>
+      <location filename="../qml/filedialog/parts/PQFileView.qml" line="1017"/>
       <source>Virtual folder</source>
       <translation>虚拟文件夹</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQFileView.qml" line="1000"/>
+      <location filename="../qml/filedialog/parts/PQFileView.qml" line="1017"/>
       <source>Pasting files into a virtual folder is not possible.</source>
       <translation>不能将文件粘贴到虚拟文件夹。</translation>
     </message>
@@ -2140,52 +2150,52 @@ file manager settings popdown: scale and crop image previews</extracomment>
       <translation>调整文件及文件夹显示尺寸</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="196"/>
+      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="202"/>
       <source>Cancel and close</source>
       <translation>取消并关闭</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="220"/>
+      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="226"/>
       <source>Sort by: </source>
       <translation>排序方式：</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="222"/>
-      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="229"/>
+      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="228"/>
+      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="235"/>
       <source>Name</source>
       <translation>文件名</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="223"/>
+      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="229"/>
       <source>Natural Name</source>
       <translation>自然名称</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="224"/>
       <location filename="../qml/filedialog/parts/PQTweaks.qml" line="230"/>
+      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="236"/>
       <source>Time modified</source>
       <translation>修改时间</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="225"/>
       <location filename="../qml/filedialog/parts/PQTweaks.qml" line="231"/>
+      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="237"/>
       <source>File size</source>
       <translation>文件大小</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="226"/>
       <location filename="../qml/filedialog/parts/PQTweaks.qml" line="232"/>
+      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="238"/>
       <source>File type</source>
       <translation>文件类型</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="227"/>
       <location filename="../qml/filedialog/parts/PQTweaks.qml" line="233"/>
+      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="239"/>
       <source>reverse order</source>
       <translation>逆序</translation>
     </message>
     <message>
-      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="354"/>
+      <location filename="../qml/filedialog/parts/PQTweaks.qml" line="360"/>
       <source>All supported images</source>
       <translation>所有支持的图片</translation>
     </message>
@@ -2213,45 +2223,45 @@ file manager settings popdown: scale and crop image previews</extracomment>
       <translation>发生错误，无法重命名文件。</translation>
     </message>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="808"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="812"/>
       <source>File successfully deleted</source>
       <translation>文件已成功删除</translation>
     </message>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="808"/>
-      <location filename="../qml/other/PQShortcuts.qml" line="818"/>
-      <location filename="../qml/other/PQShortcuts.qml" line="848"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="812"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="822"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="852"/>
       <source>Success</source>
       <translation>成功</translation>
     </message>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="811"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="815"/>
       <source>Could not delete file</source>
       <translation>无法删除文件</translation>
     </message>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="811"/>
-      <location filename="../qml/other/PQShortcuts.qml" line="821"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="815"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="825"/>
       <source>Failed</source>
       <translation>失败</translation>
     </message>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="818"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="822"/>
       <source>File successfully moved to trash</source>
       <translation>文件已成功移动到回收站</translation>
     </message>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="821"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="825"/>
       <source>Could not move file to trash</source>
       <translation>无法将文件移动到回收站</translation>
     </message>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="844"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="848"/>
       <source>Trash</source>
       <translation>回收站</translation>
     </message>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="844"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="848"/>
       <source>Nothing to restore</source>
       <translation>没有可以恢复的内容</translation>
     </message>
@@ -2262,7 +2272,7 @@ file manager settings popdown: scale and crop image previews</extracomment>
       <location filename="../qml/actions/PQMove.qml" line="36"/>
       <location filename="../qml/actions/PQRename.qml" line="156"/>
       <location filename="../qml/actions/PQRename.qml" line="165"/>
-      <location filename="../qml/other/PQShortcuts.qml" line="846"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="850"/>
       <source>Error</source>
       <translation>错误</translation>
     </message>
@@ -2520,49 +2530,49 @@ used as tooltip in the sense of &apos;file size LESS THAN 123 KB/MB&apos;</extra
       <translation>播放/暂停</translation>
     </message>
     <message>
-      <location filename="../qml/image/components/PQVideoControls.qml" line="264"/>
+      <location filename="../qml/image/components/PQVideoControls.qml" line="263"/>
       <source>Volume:</source>
       <extracomment>The volume here is referring to SOUND volume</extracomment>
       <translation>音量：</translation>
     </message>
     <message>
-      <location filename="../qml/image/components/PQVideoControls.qml" line="266"/>
+      <location filename="../qml/image/components/PQVideoControls.qml" line="265"/>
       <source>Click to mute/unmute</source>
       <translation>静音/取消静音</translation>
     </message>
     <message>
-      <location filename="../qml/image/components/PQVideoControls.qml" line="340"/>
+      <location filename="../qml/image/components/PQVideoControls.qml" line="339"/>
       <source>Lock left/right arrow keys to jumping forwards/backwards 5 seconds</source>
       <translation>锁定左/右方向键为前进/后退 5 秒</translation>
     </message>
     <message>
-      <location filename="../qml/image/components/PQVideoControls.qml" line="418"/>
+      <location filename="../qml/image/components/PQVideoControls.qml" line="417"/>
       <source>Unmute</source>
       <extracomment>refers to muting sound</extracomment>
       <translation>取消静音</translation>
     </message>
     <message>
-      <location filename="../qml/image/components/PQVideoControls.qml" line="426"/>
+      <location filename="../qml/image/components/PQVideoControls.qml" line="425"/>
       <source>Unlock arrow keys</source>
       <translation>解锁方向键</translation>
     </message>
     <message>
-      <location filename="../qml/image/components/PQVideoControls.qml" line="426"/>
+      <location filename="../qml/image/components/PQVideoControls.qml" line="425"/>
       <source>Lock arrow keys</source>
       <translation>锁定方向键</translation>
     </message>
     <message>
-      <location filename="../qml/image/components/PQVideoControls.qml" line="409"/>
+      <location filename="../qml/image/components/PQVideoControls.qml" line="408"/>
       <source>Pause video</source>
       <translation>暂停视频</translation>
     </message>
     <message>
-      <location filename="../qml/image/components/PQVideoControls.qml" line="409"/>
+      <location filename="../qml/image/components/PQVideoControls.qml" line="408"/>
       <source>Play video</source>
       <translation>播放视频</translation>
     </message>
     <message>
-      <location filename="../qml/image/components/PQVideoControls.qml" line="418"/>
+      <location filename="../qml/image/components/PQVideoControls.qml" line="417"/>
       <source>Mute</source>
       <translation>静音</translation>
     </message>
@@ -2609,7 +2619,7 @@ used as tooltip in the sense of &apos;file size LESS THAN 123 KB/MB&apos;</extra
     <message>
       <location filename="../qml/image/components/PQArchiveControls.qml" line="466"/>
       <location filename="../qml/image/components/PQDocumentControls.qml" line="420"/>
-      <location filename="../qml/image/components/PQVideoControls.qml" line="436"/>
+      <location filename="../qml/image/components/PQVideoControls.qml" line="435"/>
       <source>Reset position</source>
       <translation>重置位置</translation>
     </message>
@@ -2744,26 +2754,26 @@ used as tooltip in the sense of &apos;file size LESS THAN 123 KB/MB&apos;</extra
       <translation>复制位置到剪贴板</translation>
     </message>
     <message>
-      <location filename="../qml/mapexplorer/parts/PQMapExplorerImages.qml" line="344"/>
+      <location filename="../qml/mapexplorer/parts/PQMapExplorerImages.qml" line="349"/>
       <source>no images in currently visible area</source>
       <extracomment>the currently visible area refers to the latitude/longitude selection in the map explorer</extracomment>
       <translation>当前可见区域内没有图片</translation>
     </message>
     <message>
-      <location filename="../qml/mapexplorer/parts/PQMapExplorerImages.qml" line="357"/>
+      <location filename="../qml/mapexplorer/parts/PQMapExplorerImages.qml" line="362"/>
       <source>no images with location data in current folder</source>
       <extracomment>The location here is the GPS location</extracomment>
       <translation>当前文件夹中没有包含位置数据的图片</translation>
     </message>
     <message>
-      <location filename="../qml/mapexplorer/parts/PQMapExplorerMap.qml" line="182"/>
-      <location filename="../qml/mapexplorer/parts/PQMapExplorerMap.qml" line="476"/>
+      <location filename="../qml/mapexplorer/parts/PQMapExplorerMap.qml" line="202"/>
+      <location filename="../qml/mapexplorer/parts/PQMapExplorerMap.qml" line="504"/>
       <source>Copy location to clipboard:</source>
       <extracomment>The location here is a GPS location</extracomment>
       <translation>复制位置到剪贴板：</translation>
     </message>
     <message>
-      <location filename="../qml/mapexplorer/parts/PQMapExplorerMap.qml" line="509"/>
+      <location filename="../qml/mapexplorer/parts/PQMapExplorerMap.qml" line="537"/>
       <source>Click to show a menu for copying location to clipboard.</source>
       <extracomment>The location here is a GPS location</extracomment>
       <translation>点击显示位置复制菜单。</translation>
@@ -2974,12 +2984,12 @@ The location here is a location stored in the file meta information. This could 
   <context>
     <name>navigation</name>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="654"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="658"/>
       <source>No next sibling found.</source>
       <translation>找不到下一个手足文件。</translation>
     </message>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="661"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="665"/>
       <source>No previous sibling found.</source>
       <translation>找不到上一个手足文件。</translation>
     </message>
@@ -3012,42 +3022,42 @@ The location here is a location stored in the file meta information. This could 
       <translation>打开文件</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="69"/>
+      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="74"/>
       <source>Click anywhere to open a file</source>
       <translation>点击任意位置打开文件</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="74"/>
+      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="79"/>
       <source>Select a file</source>
       <translation>选择文件</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="102"/>
+      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="107"/>
       <source>Specify zoom level</source>
       <translation>指定缩放比例</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="378"/>
+      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="383"/>
       <source>Exit face tagging mode</source>
       <translation>退出人脸标记模式</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="385"/>
+      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="390"/>
       <source>Exit photo sphere</source>
       <translation>退出全景照片</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="386"/>
+      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="391"/>
       <source>Enter photo sphere</source>
       <translation>进入全景照片</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="393"/>
+      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="398"/>
       <source>Exit viewer mode</source>
       <translation>退出查看器模式</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="394"/>
+      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="399"/>
       <source>Enter viewer mode</source>
       <translation>进入查看器模式</translation>
     </message>
@@ -3058,7 +3068,7 @@ The location here is a location stored in the file meta information. This could 
     </message>
     <message>
       <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="73"/>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="151"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="156"/>
       <source>&amp;Open (browse images)</source>
       <translation>打开(&amp;O)</translation>
     </message>
@@ -3073,220 +3083,234 @@ The location here is a location stored in the file meta information. This could 
       <translation>退出(&amp;Q)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="104"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="109"/>
       <source>&amp;Navigation</source>
       <translation>导航(&amp;N)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="109"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="114"/>
       <source>&amp;Next</source>
       <translation>下一张(&amp;N)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="120"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="125"/>
       <source>&amp;Previous</source>
       <translation>上一张(&amp;P)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="131"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="136"/>
       <source>&amp;Last</source>
       <translation>末张(&amp;L)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="140"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="145"/>
       <source>&amp;First</source>
       <translation>首张(&amp;F)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="159"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="164"/>
       <source>&amp;Map explorer</source>
       <translation>地图浏览器(&amp;M)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="172"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="182"/>
       <source>&amp;Image</source>
       <translation>图片(&amp;I)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="177"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="187"/>
       <source>&amp;Rename</source>
       <translation>重命名(&amp;R)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="186"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="196"/>
       <source>&amp;Copy</source>
       <translation>复制(&amp;C)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="195"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="205"/>
       <source>&amp;Move</source>
       <translation>移动(&amp;M)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="204"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="214"/>
       <source>&amp;Delete</source>
       <translation>删除(&amp;D)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="214"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="224"/>
       <source>&amp;Zoom</source>
       <translation>缩放(&amp;Z)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="219"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="229"/>
       <source>&amp;In</source>
       <translation>放大(&amp;I)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="229"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="239"/>
       <source>&amp;Out</source>
       <translation>缩小(&amp;O)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="239"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="249"/>
       <source>&amp;100%</source>
       <translation>&amp;100%</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="249"/>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="290"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="259"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="313"/>
       <source>&amp;Reset</source>
       <translation>重置(&amp;R)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="260"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="272"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="326"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="374"/>
+      <source>Preserve across images</source>
+      <extracomment>This refers to preserving any change in zoom/mirror/rotation even when switching images. Please keep short.</extracomment>
+      <translation type="unfinished">Preserve across images</translation>
+    </message>
+    <message>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="283"/>
       <source>&amp;Rotate</source>
       <translation>旋转(&amp;R)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="264"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="287"/>
       <source>90° &amp;clockwise</source>
       <translation>顺时针 90°(&amp;C)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="274"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="297"/>
       <source>90° &amp;anticlockwise</source>
       <translation>逆时针 90°(&amp;A)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="301"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="337"/>
       <source>&amp;Mirror</source>
       <translation>翻转(&amp;M)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="305"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="341"/>
       <source>Horizontal</source>
       <translation>水平</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="315"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="351"/>
       <source>Vertical</source>
       <translation>垂直</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="325"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="361"/>
       <source>Reset</source>
       <translation>重置</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="339"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="386"/>
+      <source>Remember for each image</source>
+      <extracomment>This refers to remembering the individual zoom/rotation/mirror settings for each image. Please keep short.</extracomment>
+      <translation type="unfinished">Remember for each image</translation>
+    </message>
+    <message>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="399"/>
       <source>&amp;Tag faces</source>
       <translation>标记人脸(&amp;T)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="348"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="408"/>
       <source>&amp;Copy to clipboard</source>
       <translation>复制到剪贴板(&amp;C)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="357"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="417"/>
       <source>&amp;Detect QR/barcodes</source>
       <translation>检测二维码/条形码(&amp;D)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="370"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="435"/>
       <source>&amp;Folder</source>
       <translation>文件夹(&amp;F)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="380"/>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="405"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="445"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="470"/>
       <source>&amp;Setup</source>
       <translation>设置(&amp;S)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="389"/>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="414"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="454"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="479"/>
       <source>&amp;Quickstart</source>
       <translation>一键开始(&amp;Q)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="424"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="489"/>
       <source>&amp;Find</source>
       <translation>查找(&amp;F)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="433"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="498"/>
       <source>&amp;Find next</source>
       <translation>查找下一个(&amp;F)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="442"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="507"/>
       <source>&amp;Filter images</source>
       <translation>筛选图片(&amp;F)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="451"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="516"/>
       <source>&amp;Streaming (Chromecast)</source>
       <translation>投屏 (&amp;Chromecast)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="460"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="525"/>
       <source>&amp;Open in default file manager</source>
       <translation>在默认文件管理器中打开(&amp;O)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="473"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="543"/>
       <source>&amp;Extensions</source>
       <translation>扩展(&amp;E)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="477"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="547"/>
       <source>Manage extensions</source>
       <translation>管理扩展</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="530"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="600"/>
       <source>Disable extension</source>
       <translation>禁用扩展</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="530"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="600"/>
       <source>Enable extension</source>
       <translation>启用扩展</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="513"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="583"/>
       <source>Show extension</source>
       <translation>打开界面</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="513"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="583"/>
       <source>Toggle extension</source>
       <translation>开关扩展</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="561"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="636"/>
       <source>&amp;Help</source>
       <translation>帮助(&amp;H)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="566"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="641"/>
       <source>&amp;Online help</source>
       <translation>在线帮助(&amp;O)</translation>
     </message>
     <message>
-      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="574"/>
+      <location filename="../qml/other/integrated/PQMenuBarIntegrated.qml" line="649"/>
       <source>&amp;About</source>
       <translation>关于(&amp;A)</translation>
     </message>
@@ -3299,7 +3323,7 @@ The location here is a location stored in the file meta information. This could 
       <location filename="../qml/elements/templates/PQTemplateModalPopout.qml" line="291"/>
       <location filename="../qml/ongoing/modern/PQMainMenuModern.qml" line="1351"/>
       <location filename="../qml/ongoing/modern/PQMetaDataModern.qml" line="889"/>
-      <location filename="../qml/ongoing/PQSlideshowControls.qml" line="341"/>
+      <location filename="../qml/ongoing/PQSlideshowControls.qml" line="356"/>
       <source>Merge into main interface</source>
       <extracomment>Tooltip of small button to merge a popped out element (i.e., one in its own window) into the main interface</extracomment>
       <translation>合并到主界面</translation>
@@ -3310,7 +3334,7 @@ The location here is a location stored in the file meta information. This could 
       <location filename="../qml/elements/templates/PQTemplateModal.qml" line="218"/>
       <location filename="../qml/ongoing/modern/PQMainMenuModern.qml" line="1353"/>
       <location filename="../qml/ongoing/modern/PQMetaDataModern.qml" line="891"/>
-      <location filename="../qml/ongoing/PQSlideshowControls.qml" line="343"/>
+      <location filename="../qml/ongoing/PQSlideshowControls.qml" line="358"/>
       <source>Move to its own window</source>
       <extracomment>Tooltip of small button to show an element in its own window (i.e., not merged into main interface)</extracomment>
       <translation>弹出独立窗口</translation>
@@ -3419,7 +3443,7 @@ The location here is a location stored in the file meta information. This could 
       <location filename="../qml/settingsmanager/PQSettingsTabs.qml" line="95"/>
       <source>Window buttons</source>
       <extracomment>A settings title</extracomment>
-      <translation>窗口按钮</translation>
+      <translation>快捷按钮</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceAccentColor.qml" line="70"/>
@@ -3497,7 +3521,7 @@ The location here is a location stored in the file meta information. This could 
       <translation>状态信息</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="448"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="441"/>
       <source>Window management</source>
       <extracomment>Settings title</extracomment>
       <translation>管理窗口</translation>
@@ -3506,12 +3530,12 @@ The location here is a location stored in the file meta information. This could 
       <location filename="../qml/settingsmanager/PQSettingsTabs.qml" line="93"/>
       <location filename="../qml/settingsmanager/PQSettingsTabs.qml" line="106"/>
       <source>Overall Interface</source>
-      <translation>界面基础设置</translation>
+      <translation>基础设置</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/PQSettingsTabs.qml" line="94"/>
       <source>Window mode</source>
-      <translation>全屏/窗口模式</translation>
+      <translation>窗口模式</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/PQSettingsTabs.qml" line="102"/>
@@ -3523,7 +3547,7 @@ The location here is a location stored in the file meta information. This could 
       <location filename="../qml/settingsmanager/PQSettingsTabs.qml" line="103"/>
       <location filename="../qml/settingsmanager/PQSettingsTabs.qml" line="111"/>
       <source>Status Info</source>
-      <translation>状态信息</translation>
+      <translation>状态概览</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/PQSettingsTabs.qml" line="151"/>
@@ -3602,7 +3626,7 @@ The location here is a location stored in the file meta information. This could 
       <translation>外边距</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="70"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="72"/>
       <source>Image size</source>
       <extracomment>A settings title</extracomment>
       <translation>图片尺寸</translation>
@@ -3625,7 +3649,7 @@ The location here is a location stored in the file meta information. This could 
       <translation>交互</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="331"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="339"/>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfacePopout.qml" line="59"/>
       <source>Minimap</source>
       <extracomment>Settings title. The minimap is a small version of the image used to show where the view is at.
@@ -3634,7 +3658,7 @@ Used as identifying name for one of the elements in the interface</extracomment>
       <translation>概览图</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="189"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="195"/>
       <source>Mirror/Flip</source>
       <extracomment>A settings title</extracomment>
       <translation>翻转</translation>
@@ -3661,7 +3685,7 @@ Settings title</extracomment>
       <translation>动画</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewCache.qml" line="68"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewCache.qml" line="70"/>
       <source>Preloading</source>
       <extracomment>Settings title</extracomment>
       <translation>预载</translation>
@@ -3775,19 +3799,19 @@ Settings title</extracomment>
       <translation>拖放</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="437"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="439"/>
       <source>Padding</source>
       <extracomment>Settings title</extracomment>
       <translation>内边距</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="498"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="502"/>
       <source>Folder thumbnails</source>
       <extracomment>Settings title</extracomment>
       <translation>文件夹缩略图</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="589"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="593"/>
       <source>Preview</source>
       <extracomment>Settings title</extracomment>
       <translation>预览</translation>
@@ -3804,13 +3828,13 @@ Settings title</extracomment>
       <translation>间隔</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="219"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="222"/>
       <source>Shuffle</source>
       <extracomment>Settings title</extracomment>
       <translation>乱序</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="275"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="278"/>
       <source>Include subfolders</source>
       <extracomment>Settings title</extracomment>
       <translation>包含下级文件夹</translation>
@@ -3841,17 +3865,17 @@ Settings title</extracomment>
       <translation>为压缩文件显示悬浮控件</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesDocuments.qml" line="56"/>
+      <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesDocuments.qml" line="58"/>
       <source>Escape key leaves document viewer</source>
       <translation>使用 Escape 键退出文档查看器</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesDocuments.qml" line="62"/>
+      <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesDocuments.qml" line="64"/>
       <source>Show button to exit document viewer</source>
       <translation>显示开关文档查看器的按钮</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesDocuments.qml" line="68"/>
+      <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesDocuments.qml" line="70"/>
       <source>Automatically enter document viewer</source>
       <translation>自动进入文档查看器</translation>
     </message>
@@ -3869,7 +3893,7 @@ Settings title</extracomment>
     </message>
     <message>
       <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesArchives.qml" line="68"/>
-      <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesDocuments.qml" line="106"/>
+      <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesDocuments.qml" line="108"/>
       <source>use left/right arrow to load previous/next page</source>
       <translation>使用左/右方向键翻页</translation>
     </message>
@@ -3909,7 +3933,7 @@ Settings title</extracomment>
       <translation>跳过大于此大小的压缩文件：</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesArchives.qml" line="139"/>
+      <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesArchives.qml" line="141"/>
       <source>Do not load more than this many files:</source>
       <translation>跳过大于此内部文件数量的压缩文件：</translation>
     </message>
@@ -3932,7 +3956,7 @@ Settings title</extracomment>
     </message>
     <message>
       <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesVideos.qml" line="55"/>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="194"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="197"/>
       <source>Loop</source>
       <extracomment>Settings title</extracomment>
       <translation>循环播放</translation>
@@ -4031,8 +4055,8 @@ Settings title</extracomment>
     <message>
       <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesSpheres.qml" line="110"/>
       <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="50"/>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="198"/>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="234"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="204"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="240"/>
       <source>All animations are currently disabled globally.</source>
       <translation>动画已全局禁用。</translation>
     </message>
@@ -4054,19 +4078,19 @@ Settings title</extracomment>
       <translation>为动图显示悬浮控件</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesDocuments.qml" line="90"/>
+      <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesDocuments.qml" line="92"/>
       <location filename="../qml/settingsmanager/PQSettingsTabs.qml" line="335"/>
       <source>Documents</source>
       <extracomment>Settings title</extracomment>
       <translation>文档</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesDocuments.qml" line="92"/>
+      <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesDocuments.qml" line="94"/>
       <source>When a document is loaded it is possible to navigate through the pages of such a file either through floating controls that show up when the document contains more than one page, or by entering the viewer mode. When the viewer mode is activated all pages are loaded as thumbnails. The viewer mode can be activated by shortcut or through a small button located below the status info and as part of the floating navigation.</source>
       <translation>加载文档后，您可以通过两种方式浏览其页面：一是当文档包含多页时显示的悬浮控件，二是进入查看器模式。在查看器模式下，所有页面将以缩略图形式展现。您可以通过快捷键，或点击状态信息下方及悬浮控件中的按钮进入该模式。</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesDocuments.qml" line="99"/>
+      <location filename="../qml/settingsmanager/filetypes/PQSettingsFiletypesDocuments.qml" line="101"/>
       <source>show floating controls for documents</source>
       <translation>为文档显示悬浮控件</translation>
     </message>
@@ -4127,105 +4151,105 @@ Settings title</extracomment>
       <translation>外边距：</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="72"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="74"/>
       <source>PhotoQt ensures that an image is fully visible when first loaded. To achieve this, large images are zoomed out to fit into the view, but images smaller than the view are left as-is. Alternatively, large images can be loaded at full scale, and small images can be zoomed in to also fit into view. The latter option might result in small images appearing pixelated.</source>
       <translation>PhotoQt 默认确保图片在首次加载时完整显示。为此，大尺寸图片会被缩小以适应窗口，而小于窗口的图片则保持原样。或者，您也可以选择以原始尺寸加载大尺寸图片，或将小尺寸图片放大以适应窗口。请注意，后一种选择可能会导致小图呈现出像素感。</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="72"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="74"/>
       <source>In addition, PhotoQt by default scales the displayed images according to the scale factor of the screen so that images are displayed in their true size. If disabled then the main image will be scaled accordingly with the rest of the application.</source>
       <translation>此外，PhotoQt 默认会根据屏幕缩放比例调整所显示图像的大小，确保图像以真实尺寸显示。若禁用此项，主图像将与程序的其他部分同步缩放。</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="84"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="86"/>
       <source>large images:</source>
       <translation>大尺寸图片：</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="89"/>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="112"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="91"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="114"/>
       <source>fit to view</source>
       <translation>适应窗口</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="93"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="95"/>
       <source>load at full scale</source>
       <translation>原始尺寸</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="107"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="109"/>
       <source>small images:</source>
       <translation>小尺寸图片：</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="118"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="120"/>
       <source>load as-is</source>
       <translation>原始尺寸</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="124"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="126"/>
       <source>respect scale factor of screen</source>
       <translation>遵循屏幕缩放比例</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="150"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="152"/>
       <source>Note that if PhotoQt is told to preserve zoom levels across images, then this setting here will have no effect.</source>
       <translation type="unfinished">Note that if PhotoQt is told to preserve zoom levels across images, then this setting here will have no effect.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="159"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="161"/>
       <source>Rescaling and Interpolation</source>
       <extracomment>A settings title</extracomment>
       <translation type="unfinished">Rescaling and Interpolation</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="161"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="163"/>
       <source>Whenever an image is shown at a size that is not its original size, PhotoQt employs various techniques to make the image look right. By default, after a transformation (for example zooming) has completed, it loads and displays a properly rescaled version of the image. In certain cases it can be desirable to not do any rescaling for small images (that is, images that are smaller than the window size) or rescale images beyond their original size. It is also possible to disable this behavior altogether for all images (not recommended). When an image is not to be rescaled, then some real-time interpolation can be applied to the displayed image.</source>
       <translation type="unfinished">Whenever an image is shown at a size that is not its original size, PhotoQt employs various techniques to make the image look right. By default, after a transformation (for example zooming) has completed, it loads and displays a properly rescaled version of the image. In certain cases it can be desirable to not do any rescaling for small images (that is, images that are smaller than the window size) or rescale images beyond their original size. It is also possible to disable this behavior altogether for all images (not recommended). When an image is not to be rescaled, then some real-time interpolation can be applied to the displayed image.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="168"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="170"/>
       <source>Rescale all images</source>
       <translation type="unfinished">Rescale all images</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="185"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="187"/>
       <source>Do not rescale small images</source>
       <translation type="unfinished">Do not rescale small images</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="190"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="192"/>
       <source>Do not rescale images beyond original size</source>
       <translation type="unfinished">Do not rescale images beyond original size</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="199"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="201"/>
       <source>Do not rescale any images</source>
       <translation type="unfinished">Do not rescale any images</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="208"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="210"/>
       <source>real-time interpolation:</source>
       <translation type="unfinished">real-time interpolation:</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="244"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="246"/>
       <source>Rescaling Mode</source>
       <extracomment>A settings title</extracomment>
       <translation type="unfinished">Rescaling Mode</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="246"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="248"/>
       <source>Images that are requested that have a different size than their original size need to be rescaled accordingly. Many image plugins support two types of rescaling: Using bilinear smoothing for best quality, or without any smoothing for faster rescaling but potentially resulting in minor artifacts.</source>
       <translation type="unfinished">Images that are requested that have a different size than their original size need to be rescaled accordingly. Many image plugins support two types of rescaling: Using bilinear smoothing for best quality, or without any smoothing for faster rescaling but potentially resulting in minor artifacts.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="253"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="255"/>
       <source>no smoothing (faster)</source>
       <translation type="unfinished">no smoothing (faster)</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="254"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewLook.qml" line="256"/>
       <source>bilinear filtering (better quality)</source>
       <translation type="unfinished">bilinear filtering (better quality)</translation>
     </message>
@@ -4444,7 +4468,7 @@ Settings title</extracomment>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceBackground.qml" line="388"/>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="394"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="398"/>
       <source>close window</source>
       <extracomment>what to do when the empty background is clicked
 ----------
@@ -4464,13 +4488,13 @@ Please keep short!</extracomment>
       <translation>切换窗口边框</translation>
     </message>
     <message>
-      <location filename="../qml/elements/basics/PQAdvancedSlider.qml" line="147"/>
+      <location filename="../qml/elements/basics/PQAdvancedSlider.qml" line="137"/>
       <source>Enter a value</source>
       <extracomment>Tooltip, The value here is a number.</extracomment>
       <translation type="unfinished">Enter a value</translation>
     </message>
     <message>
-      <location filename="../qml/elements/basics/PQAdvancedSlider.qml" line="187"/>
+      <location filename="../qml/elements/basics/PQAdvancedSlider.qml" line="177"/>
       <source>Click to edit</source>
       <extracomment>Tooltip, used as in: Click to edit this value</extracomment>
       <translation>点击以编辑</translation>
@@ -4483,21 +4507,21 @@ Please keep short!</extracomment>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="55"/>
       <source>show status information</source>
-      <translation>显示状态信息</translation>
+      <translation>显示状态概览</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="90"/>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="254"/>
       <source>counter</source>
       <extracomment>Please keep short! The counter shows where we are in the folder.</extracomment>
-      <translation>计数</translation>
+      <translation>文件计数</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="92"/>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="256"/>
       <source>filename</source>
       <extracomment>Please keep short!</extracomment>
-      <translation>文件名称</translation>
+      <translation>文件名</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="94"/>
@@ -4518,7 +4542,7 @@ Please keep short!</extracomment>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="262"/>
       <source>zoom</source>
       <extracomment>Please keep short! This is the current zoom level.</extracomment>
-      <translation>缩放</translation>
+      <translation>缩放比例</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="102"/>
@@ -4532,18 +4556,18 @@ Please keep short!</extracomment>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="268"/>
       <source>color profile</source>
       <extracomment>Please keep short! This is the color profile used for the current image</extracomment>
-      <translation>颜色配置</translation>
+      <translation>色彩配置</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="106"/>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="270"/>
       <source>star rating</source>
       <extracomment>Please keep short! This is the star rating of the current image</extracomment>
-      <translation type="unfinished">star rating</translation>
+      <translation>评分</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="277"/>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="401"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="405"/>
       <source>add</source>
       <extracomment>This is written on a button that is used to add a selected block to the status info section.</extracomment>
       <translation>添加</translation>
@@ -4555,41 +4579,41 @@ Please keep short!</extracomment>
       <translation>字体大小：</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="324"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="326"/>
       <source>The status info can either be shown at all times, or it can be hidden automatically based on different criteria. It can either be hidden unless the mouse cursor is near the top edge of the screen or until the mouse cursor is moved anywhere. After a specified timeout it will then hide again. In addition to these criteria, it can also be shown shortly whenever the image changes.</source>
       <translation>状态信息可以设置为始终显示，也可以设置为仅在满足指定条件（如鼠标位于 PhotoQt 顶部边缘，移动鼠标）时显示。达到指定的超时时间后，它将自动隐藏。此外，也可以设置为在图片切换时短暂显示状态信息。</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="383"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="378"/>
       <source>also show when image changes</source>
       <extracomment>Refers to the status information&apos;s auto-hide feature, this is an additional case it can be shown</extracomment>
       <translation>切换图片时显示</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="416"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="409"/>
       <source>Position</source>
       <extracomment>Settings title</extracomment>
       <translation>位置</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="418"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="411"/>
       <source>The status info is typically shown along the top left corner of the window. If preferred, it is also possible to show it centered along the top edge or in the top right corner.</source>
       <translation>状态信息通常在窗口左上角显示，也可以设置成在顶端或右上角显示。</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="450"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="443"/>
       <source>By default it is possible to drag the status info around as desired. However, it is also possible to use the status info for managing the window itself. When enabled, dragging the status info will drag the window around, and double clicking the status info will toggle the maximized status of the window.</source>
       <translation>状态信息可以随意拖动来移动位置，也可以用来管理窗口。启用此功能后，拖动状态信息即可移动窗口，双击状态信息即可切换窗口的最大化状态。</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="458"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="451"/>
       <source>manage window through status info</source>
       <translation>通过状态信息管理窗口</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="322"/>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="464"/>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="252"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="324"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="470"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="256"/>
       <source>Visibility</source>
       <extracomment>Settings title</extracomment>
       <translation>可见性</translation>
@@ -4801,23 +4825,23 @@ Please keep short!</extracomment>
       <translation>使用鼠标滚轮移动图像</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsExtraMouse.qml" line="104"/>
+      <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsExtraMouse.qml" line="106"/>
       <source>Mouse Wheel</source>
       <extracomment>Settings title</extracomment>
       <translation type="unfinished">Mouse Wheel</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsExtraMouse.qml" line="106"/>
+      <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsExtraMouse.qml" line="108"/>
       <source>The speed of scrolling is determined by a variety of factors. A touchpad typically allows for near pixel-perfect movements, whereas physical mice typically move the wheel in fixed steps. With certain hardware this can result in the physical mouse wheel to register a slow scrolling speed. Thus, the speed of scrolling with a mouse wheel can be scaled up here. Note that this setting does not affect the zoom speed!</source>
       <translation type="unfinished">The speed of scrolling is determined by a variety of factors. A touchpad typically allows for near pixel-perfect movements, whereas physical mice typically move the wheel in fixed steps. With certain hardware this can result in the physical mouse wheel to register a slow scrolling speed. Thus, the speed of scrolling with a mouse wheel can be scaled up here. Note that this setting does not affect the zoom speed!</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsExtraMouse.qml" line="112"/>
+      <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsExtraMouse.qml" line="114"/>
       <source>Increase scroll speed</source>
       <translation type="unfinished">Increase scroll speed</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsExtraMouse.qml" line="181"/>
+      <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsExtraMouse.qml" line="187"/>
       <source>hide cursor after timeout</source>
       <translation>超时后隐藏光标</translation>
     </message>
@@ -4869,13 +4893,13 @@ Please keep short!</extracomment>
       <translation>双击被定义为快速连续的两次点击。这意味着 PhotoQt 必须等待一段时间，以确认是否有第二次点击，然后再对单击进行响应。因此，检测双击的阈值（以毫秒为单位）应该尽可能小，同时又能可靠地检测到双击。如果将此值设置为零，双击将被视为两次独立的单击。</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsExtraMouse.qml" line="172"/>
+      <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsExtraMouse.qml" line="178"/>
       <source>Hide mouse cursor</source>
       <extracomment>Settings title</extracomment>
       <translation>隐藏鼠标光标</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsExtraMouse.qml" line="174"/>
+      <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsExtraMouse.qml" line="180"/>
       <source>Whenever an image is viewed and mouse cursor rests on the image it is possible to hide the mouse cursor after a set timeout. This way the cursor does not get in the way of actually viewing an image.</source>
       <translation>查看图像时，可以设置鼠标光标在图像上悬停多长时间后自动隐藏，以避免光标影响看图体验。</translation>
     </message>
@@ -4891,128 +4915,128 @@ Please keep short!</extracomment>
       <translation>PhotoQt 会预加载当前文件夹中所有文件的缩略图，并将它们并排显示在一起。通过在缩略图之间加入一些间距，可以更好地分隔各个图像。</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="69"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="71"/>
       <source>Highlight</source>
       <extracomment>Settings title</extracomment>
       <translation>高亮</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="71"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="73"/>
       <source>The thumbnail corresponding to the currently loaded image is highlighted so that it is easy to spot. The same highlight effect is used when hovering over a thumbnail image. The different effects can be combined as desired.</source>
       <translation>当前加载的图像对应的缩略图会被高亮显示，以便于识别。同样的高亮效果也会在鼠标悬停于缩略图上时显示。可以根据需要组合不同的效果。</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="83"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="85"/>
       <source>invert background color</source>
       <extracomment>effect for highlighting active thumbnail</extracomment>
       <translation>反转背景颜色</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="91"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="93"/>
       <source>invert label color</source>
       <extracomment>effect for highlighting active thumbnail</extracomment>
       <translation>反转标签颜色</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="99"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="101"/>
       <source>line below</source>
       <extracomment>effect for highlighting active thumbnail</extracomment>
       <translation>下划线</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="107"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="109"/>
       <source>magnify</source>
       <extracomment>effect for highlighting active thumbnail</extracomment>
       <translation>放大</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="119"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="121"/>
       <source>lift up</source>
       <extracomment>effect for highlighting active thumbnail</extracomment>
       <translation>抬升</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="164"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="168"/>
       <source>Top or Bottom</source>
       <extracomment>Settings title</extracomment>
       <translation type="unfinished">Top or Bottom</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="166"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="170"/>
       <source>With the integrated interface, the thumbnail bar can be shown along the top or bottom edge of the main area. Note that this setting is preserved when changing the interface variant.</source>
       <translation type="unfinished">With the integrated interface, the thumbnail bar can be shown along the top or bottom edge of the main area. Note that this setting is preserved when changing the interface variant.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="173"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="177"/>
       <source>Enable thumbnail bar</source>
       <translation type="unfinished">Enable thumbnail bar</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="188"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="192"/>
       <source>top edge</source>
       <extracomment>as in: the top edge of the window (for thumbnails bar)</extracomment>
       <translation type="unfinished">top edge</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="196"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="200"/>
       <source>bottom edge</source>
       <extracomment>as in: the bottom edge of the window (for thumbnails bar)</extracomment>
       <translation type="unfinished">bottom edge</translation>
     </message>
     <message>
-      <location filename="../qml/ongoing/PQThumbnails.qml" line="915"/>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="266"/>
+      <location filename="../qml/ongoing/PQThumbnails.qml" line="940"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="270"/>
       <source>hide when not needed</source>
       <extracomment>used as in: hide thumbnail bar when not needed</extracomment>
       <translation>不需要时隐藏</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="224"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="228"/>
       <source>Center on active</source>
       <extracomment>Settings title</extracomment>
       <translation>居中显示活动缩略图</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="226"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="230"/>
       <source>When switching between images PhotoQt always makes sure that the thumbnail corresponding to the currently viewed image is visible somewhere along the thumbnail bar. Additionally it is possible to tell PhotoQt to not only keep it visible but also keep it in the center of the edge.</source>
       <translation>切换图像时，PhotoQt 会确保当前图像对应的缩略图在缩略图栏中始终可见。此外，还可以进一步设置，使其不仅可见，而且居中显示于缩略图栏。</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="233"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="237"/>
       <source>keep active thumbnail in center</source>
       <translation>将活动缩略图居中显示</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="254"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="258"/>
       <source>The visibility of the thumbnail bar can be set depending on personal choice. The bar can either always be kept visible, it can be hidden unless the mouse cursor is close to the respective screen edge, or it can be kept visible unless the main image has been zoomed in.</source>
       <translation>缩略图栏的可见性可以根据个人偏好进行设置。可以设置为始终可见，或仅在鼠标接近屏幕边缘时可见，或是主图像放大前始终可见。</translation>
     </message>
     <message>
-      <location filename="../qml/ongoing/PQThumbnails.qml" line="842"/>
+      <location filename="../qml/ongoing/PQThumbnails.qml" line="867"/>
       <source>fit thumbnails</source>
       <translation>适应缩略图</translation>
     </message>
     <message>
-      <location filename="../qml/ongoing/PQThumbnails.qml" line="857"/>
+      <location filename="../qml/ongoing/PQThumbnails.qml" line="882"/>
       <source>scale and crop thumbnails</source>
       <translation>缩放并裁剪缩略图</translation>
     </message>
     <message>
-      <location filename="../qml/ongoing/PQThumbnails.qml" line="928"/>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="274"/>
+      <location filename="../qml/ongoing/PQThumbnails.qml" line="953"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="278"/>
       <source>always keep visible</source>
       <extracomment>used as in: always keep thumbnail bar visible</extracomment>
       <translation>始终可见</translation>
     </message>
     <message>
-      <location filename="../qml/ongoing/PQThumbnails.qml" line="941"/>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="282"/>
+      <location filename="../qml/ongoing/PQThumbnails.qml" line="966"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsBar.qml" line="286"/>
       <source>hide when zoomed in</source>
       <extracomment>used as in: hide thumbnail bar when zoomed in</extracomment>
       <translation>缩放时隐藏</translation>
     </message>
     <message>
-      <location filename="../qml/ongoing/PQThumbnails.qml" line="957"/>
+      <location filename="../qml/ongoing/PQThumbnails.qml" line="982"/>
       <source>show filename labels</source>
       <translation>显示文件名标签</translation>
     </message>
@@ -5029,40 +5053,46 @@ Please keep short!</extracomment>
     </message>
     <message>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="661"/>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="72"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="83"/>
       <source>Scale and crop</source>
       <extracomment>Settings title</extracomment>
       <translation>缩放裁剪</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="74"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="62"/>
+      <source>extend upper size limit</source>
+      <extracomment>The size limit here refers to the size of thumbnails and what maximum size they can be set to</extracomment>
+      <translation type="unfinished">extend upper size limit</translation>
+    </message>
+    <message>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="85"/>
       <source>The thumbnail for an image can either be scaled to fit fully inside the maximum size specified above, or it can be scaled and cropped such that it takes up all available space. In the latter case some parts of a thumbnail image might be cut off. In addition, thumbnails that are smaller than the size specified above can be kept at their original size.</source>
       <translation>图像的缩略图可以缩放以完全适应上面指定的最大大小，也可以缩放并裁剪以占据所有可用空间。在后一种情况下，缩略图的某些部分可能会被裁掉。此外，可以将小于指定大小的缩略图以原始大小显示。</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="75"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="86"/>
       <source>A third option is to scale all thumbnails to the height of the bar and vary their width. Note that this requires all thumbnails to be preloaded at the start potentially causing short stutters in the interface. Such a listing of images at various widths can also be a little more difficult to scroll through.</source>
       <translation type="unfinished">A third option is to scale all thumbnails to the height of the bar and vary their width. Note that this requires all thumbnails to be preloaded at the start potentially causing short stutters in the interface. Such a listing of images at various widths can also be a little more difficult to scroll through.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="87"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="98"/>
       <source>fit thumbnail</source>
       <translation>适应缩略图</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="95"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="106"/>
       <source>scale and crop thumbnail</source>
       <translation>缩放并裁剪缩略图</translation>
     </message>
     <message>
-      <location filename="../qml/ongoing/PQThumbnails.qml" line="872"/>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="103"/>
+      <location filename="../qml/ongoing/PQThumbnails.qml" line="897"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="114"/>
       <source>same height, varying width</source>
       <translation>高度固定，宽度可变</translation>
     </message>
     <message>
-      <location filename="../qml/ongoing/PQThumbnails.qml" line="900"/>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="113"/>
+      <location filename="../qml/ongoing/PQThumbnails.qml" line="925"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="124"/>
       <source>keep small thumbnails small</source>
       <translation>小缩略图保持原始大小</translation>
     </message>
@@ -5072,29 +5102,29 @@ Please keep short!</extracomment>
       <translation>在每个缩略图上方，PhotoQt 可以添加一个带有文件名的小型文本标签。文件名的字体大小可以自由调整。如果文件名过长，无法完全显示在可用空间内，则只显示文件名的开头和结尾。此外，对于未加载或未悬停的缩略图，其标签可以以较低的不透明度显示。</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsInfo.qml" line="78"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsInfo.qml" line="80"/>
       <source>decrease opacity for inactive thumbnails</source>
       <translation>降低非活动缩略图的不透明度</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="138"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="149"/>
       <source>Icons only</source>
       <extracomment>Settings title</extracomment>
       <translation>仅显示图标</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="140"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="151"/>
       <source>Instead of loading actual thumbnail images in the background, PhotoQt can instead simply show the respective icon for the filetype. This requires much fewer resources and time but is not as user friendly.</source>
       <translation>PhotoQt 也可以显示文件类型对应的图标，而不是在后台加载实际的缩略图图像。这种方式需要的资源和时间更少，但用户体验较差。</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="153"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="164"/>
       <source>use actual thumbnail images</source>
       <extracomment>The word actual is used with the same meaning as: real</extracomment>
       <translation>使用缩略图</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="161"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsImage.qml" line="172"/>
       <source>use filetype icons</source>
       <translation>使用文件类型图标</translation>
     </message>
@@ -5111,19 +5141,19 @@ Please keep short!</extracomment>
     </message>
     <message>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="190"/>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsInfo.qml" line="99"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsInfo.qml" line="101"/>
       <source>Tooltip</source>
       <extracomment>Settings title</extracomment>
       <translation>图片信息提示</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsInfo.qml" line="101"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsInfo.qml" line="103"/>
       <source>PhotoQt can show additional information about an image in the form of a tooltip that is shown when the mouse cursor hovers above a thumbnail. The displayed information includes the full file name, file size, and file type.</source>
       <translation>鼠标悬停在缩略图上时，PhotoQt 会以工具提示的方式展示图片的额外信息，如完整文件名、文件大小和文件类型。</translation>
     </message>
     <message>
-      <location filename="../qml/ongoing/PQThumbnails.qml" line="965"/>
-      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsInfo.qml" line="108"/>
+      <location filename="../qml/ongoing/PQThumbnails.qml" line="990"/>
+      <location filename="../qml/settingsmanager/thumbnails/PQSettingsThumbnailsInfo.qml" line="110"/>
       <source>show tooltips</source>
       <translation>显示图片信息提示</translation>
     </message>
@@ -5274,8 +5304,8 @@ Please keep short!</extracomment>
       <translation>导入配置失败。</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="434"/>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="346"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="437"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="349"/>
       <source>music volume during videos with audio:</source>
       <extracomment>some options as to what will happen with the music volume while videos are playing
 ----------
@@ -5283,62 +5313,62 @@ some options as to what will happen with the slideshow music volume while videos
       <translation type="unfinished">music volume during videos with audio:</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="439"/>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="352"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="442"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="355"/>
       <source>mute</source>
       <extracomment>one option as to what will happen with the slideshow music volume while videos are playing</extracomment>
       <translation type="unfinished">mute</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="440"/>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="354"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="443"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="357"/>
       <source>lower</source>
       <extracomment>one option as to what will happen with the slideshow music volume while videos are playing</extracomment>
       <translation type="unfinished">lower</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="441"/>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="356"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="444"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="359"/>
       <source>leave unchanged</source>
       <extracomment>one option as to what will happen with the slideshow music volume while videos are playing</extracomment>
       <translation type="unfinished">leave unchanged</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="468"/>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="385"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="471"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="388"/>
       <source>No music files selected</source>
       <translation type="unfinished">No music files selected</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="542"/>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="448"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="545"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="451"/>
       <source>Move file up one position</source>
       <extracomment>This relates to the list of music files for slideshows</extracomment>
       <translation type="unfinished">Move file up one position</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="557"/>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="462"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="560"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="465"/>
       <source>Move file down one position</source>
       <extracomment>This relates to the list of music files for slideshows</extracomment>
       <translation type="unfinished">Move file down one position</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="570"/>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="474"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="573"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="477"/>
       <source>Delete this file from the list</source>
       <extracomment>This relates to the list of music files for slideshows</extracomment>
       <translation type="unfinished">Delete this file from the list</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="586"/>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="490"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="589"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="493"/>
       <source>Add music files</source>
       <translation type="unfinished">Add music files</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="602"/>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="506"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="605"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="509"/>
       <source>shuffle order</source>
       <translation type="unfinished">shuffle order</translation>
     </message>
@@ -5502,7 +5532,7 @@ some options as to what will happen with the slideshow music volume while videos
       <location filename="../qml/ongoing/modern/PQMetaDataModern.qml" line="846"/>
       <location filename="../qml/ongoing/modern/PQStatusInfoModern.qml" line="838"/>
       <location filename="../qml/ongoing/modern/PQWindowButtonsModern.qml" line="897"/>
-      <location filename="../qml/ongoing/PQThumbnails.qml" line="974"/>
+      <location filename="../qml/ongoing/PQThumbnails.qml" line="999"/>
       <location filename="../qml/other/integrated/PQSideBarIntegrated.qml" line="550"/>
       <source>Manage in settings manager</source>
       <translation type="unfinished">Manage in settings manager</translation>
@@ -5551,17 +5581,17 @@ some options as to what will happen with the slideshow music volume while videos
     <message>
       <location filename="../qml/ongoing/modern/PQStatusInfoModern.qml" line="811"/>
       <source>top left</source>
-      <translation type="unfinished">top left</translation>
+      <translation>左上角</translation>
     </message>
     <message>
       <location filename="../qml/ongoing/modern/PQStatusInfoModern.qml" line="819"/>
       <source>top center</source>
-      <translation type="unfinished">top center</translation>
+      <translation>正上方</translation>
     </message>
     <message>
       <location filename="../qml/ongoing/modern/PQStatusInfoModern.qml" line="827"/>
       <source>top right</source>
-      <translation type="unfinished">top right</translation>
+      <translation>右上角</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfacePopout.qml" line="53"/>
@@ -5720,43 +5750,43 @@ some options as to what will happen with the slideshow music volume while videos
       <translation type="unfinished">descending order</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="227"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="233"/>
       <source>When switching between images PhotoQt can add an animation to smoothes such a transition. There are a whole bunch of transitions to choose from, and also an option for PhotoQt to choose one at random each time. Additionally, the speed of the chosen animation can be chosen from very slow to very fast.</source>
       <translation type="unfinished">When switching between images PhotoQt can add an animation to smoothes such a transition. There are a whole bunch of transitions to choose from, and also an option for PhotoQt to choose one at random each time. Additionally, the speed of the chosen animation can be chosen from very slow to very fast.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="241"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="247"/>
       <source>animate switching between images</source>
       <translation type="unfinished">animate switching between images</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="261"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="267"/>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="69"/>
       <source>Animation:</source>
       <translation type="unfinished">Animation:</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="266"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="272"/>
       <source>opacity</source>
       <extracomment>This is referring to an in/out animation of images</extracomment>
       <translation type="unfinished">opacity</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="268"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="274"/>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="78"/>
       <source>along x-axis</source>
       <extracomment>This is referring to an in/out animation of images</extracomment>
       <translation type="unfinished">along x-axis</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="270"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="276"/>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="80"/>
       <source>along y-axis</source>
       <extracomment>This is referring to an in/out animation of images</extracomment>
       <translation type="unfinished">along y-axis</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="272"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="278"/>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="100"/>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="264"/>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="82"/>
@@ -5767,54 +5797,54 @@ Please keep short! This is the rotation of the current image</extracomment>
       <translation type="unfinished">rotation</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="274"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="280"/>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="84"/>
       <source>explosion</source>
       <extracomment>This is referring to an in/out animation of images</extracomment>
       <translation type="unfinished">explosion</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="276"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="282"/>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="86"/>
       <source>implosion</source>
       <extracomment>This is referring to an in/out animation of images</extracomment>
       <translation type="unfinished">implosion</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="278"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="284"/>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="88"/>
       <source>choose one at random</source>
       <extracomment>This is referring to an in/out animation of images</extracomment>
       <translation type="unfinished">choose one at random</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="295"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="301"/>
       <source>speed:</source>
       <translation type="unfinished">speed:</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="305"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="313"/>
       <source>(higher value = slower)</source>
       <extracomment>The value is a numerical value expressing the speed of animating between images</extracomment>
       <translation type="unfinished">(higher value = slower)</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewCache.qml" line="69"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewCache.qml" line="71"/>
       <source>The number of images in both directions (previous and next) that should be preloaded in the background. Images are not preloaded until the main image has been displayed. This improves navigating through all images in the folder, but the tradeoff is an increased memory consumption. It is recommended to keep this at a low number.</source>
       <translation type="unfinished">The number of images in both directions (previous and next) that should be preloaded in the background. Images are not preloaded until the main image has been displayed. This improves navigating through all images in the folder, but the tradeoff is an increased memory consumption. It is recommended to keep this at a low number.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewCache.qml" line="93"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewCache.qml" line="97"/>
       <source>only current image will be loaded</source>
       <translation type="unfinished">only current image will be loaded</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewCache.qml" line="95"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewCache.qml" line="99"/>
       <source>preload 1 image in both directions</source>
       <translation type="unfinished">preload 1 image in both directions</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewCache.qml" line="96"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewCache.qml" line="100"/>
       <source>preload %1 images in both directions</source>
       <translation type="unfinished">preload %1 images in both directions</translation>
     </message>
@@ -5829,85 +5859,85 @@ Please keep short! This is the rotation of the current image</extracomment>
       <translation type="unfinished">zoom speed:</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="70"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="72"/>
       <source>relative zoom speed</source>
       <translation type="unfinished">relative zoom speed</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="77"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="79"/>
       <source>absolute zoom speed</source>
       <translation type="unfinished">absolute zoom speed</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="94"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="96"/>
       <source>minimum zoom</source>
       <translation type="unfinished">minimum zoom</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="119"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="123"/>
       <source>maximum zoom</source>
       <translation type="unfinished">maximum zoom</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="147"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="153"/>
       <source>Zoom to/from:</source>
       <translation type="unfinished">Zoom to/from:</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="153"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="159"/>
       <source>mouse position</source>
       <extracomment>refers to where to zoom to/from</extracomment>
       <translation type="unfinished">mouse position</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="160"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="166"/>
       <source>image center</source>
       <extracomment>refers to where to zoom to/from</extracomment>
       <translation type="unfinished">image center</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="225"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="231"/>
       <source>Animate switching images</source>
       <extracomment>A settings title</extracomment>
       <translation type="unfinished">Animate switching images</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="333"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="341"/>
       <source>The minimap is a small version of the image that is shown in the lower right corner whenever the image has been zoomed in. It shows the currently visible section of the image and allows to navigate to other parts of the image by clicking at a location or by dragging the highlighted rectangle.</source>
       <translation type="unfinished">The minimap is a small version of the image that is shown in the lower right corner whenever the image has been zoomed in. It shows the currently visible section of the image and allows to navigate to other parts of the image by clicking at a location or by dragging the highlighted rectangle.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="340"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="348"/>
       <source>Show minimap</source>
       <translation type="unfinished">Show minimap</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="347"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="355"/>
       <source>small minimap</source>
       <translation type="unfinished">small minimap</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="348"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="356"/>
       <source>normal minimap</source>
       <translation type="unfinished">normal minimap</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="349"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="357"/>
       <source>large minimap</source>
       <translation type="unfinished">large minimap</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="350"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="358"/>
       <source>very large minimap</source>
       <translation type="unfinished">very large minimap</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="191"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="197"/>
       <source>Images can be manipulated inside PhotoQt in a variety of ways, including their zoom and rotation. Another property that can be manipulated is the mirroring (or flipping) of images both vertically and horizontally. By default, PhotoQt animates this process, but this behavior can be disabled here. In that case the mirror/flip happens instantaneously.</source>
       <translation type="unfinished">Images can be manipulated inside PhotoQt in a variety of ways, including their zoom and rotation. Another property that can be manipulated is the mirroring (or flipping) of images both vertically and horizontally. By default, PhotoQt animates this process, but this behavior can be disabled here. In that case the mirror/flip happens instantaneously.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="205"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewInteraction.qml" line="211"/>
       <source>Animate mirror/flip</source>
       <translation type="unfinished">Animate mirror/flip</translation>
     </message>
@@ -6012,17 +6042,17 @@ Please keep short! This is the rotation of the current image</extracomment>
       <translation type="unfinished">font size:</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewFaceTags.qml" line="126"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewFaceTags.qml" line="128"/>
       <source>show border around face tags</source>
       <translation type="unfinished">show border around face tags</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewFaceTags.qml" line="145"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewFaceTags.qml" line="147"/>
       <source>border width:</source>
       <translation type="unfinished">border width:</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewFaceTags.qml" line="157"/>
+      <location filename="../qml/settingsmanager/imageview/PQSettingsImageViewFaceTags.qml" line="161"/>
       <source>color:</source>
       <translation type="unfinished">color:</translation>
     </message>
@@ -6141,23 +6171,23 @@ Used as identifying name for one of the elements in the interface</extracomment>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceOverallInterface.qml" line="93"/>
       <source>PhotoQt has been translated into a number of different languages. Not all of the languages have a complete translation yet, and new translators are always needed. If you are willing and able to help, that would be greatly appreciated.</source>
-      <translation type="unfinished">PhotoQt has been translated into a number of different languages. Not all of the languages have a complete translation yet, and new translators are always needed. If you are willing and able to help, that would be greatly appreciated.</translation>
+      <translation>PhotoQt 现已支持多种语言。不过，部分语言的翻译工作尚未完成。多一个人，多一份力，如果你有翻译基础，并愿意提供帮助，随时欢迎你的加入。</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceOverallInterface.qml" line="94"/>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceOverallInterface.qml" line="119"/>
       <source>Thank you to all who volunteered their time to help translate PhotoQt into other languages!</source>
-      <translation type="unfinished">Thank you to all who volunteered their time to help translate PhotoQt into other languages!</translation>
+      <translation>在这里，先感谢各位译者，是他们用自己的时间，让更多用户用上自己熟悉的语言！</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceOverallInterface.qml" line="95"/>
       <source>If you want to help with the translations, either by translating or by reviewing existing translations, head over to the translation page on Crowdin:</source>
-      <translation type="unfinished">If you want to help with the translations, either by translating or by reviewing existing translations, head over to the translation page on Crowdin:</translation>
+      <translation>如果你也想参与进来，不管是翻译新文本，还是审校现有内容，欢迎前往Crowdin项目页面：</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceOverallInterface.qml" line="146"/>
       <source>Interface variant</source>
-      <translation type="unfinished">Interface variant</translation>
+      <translation>界面样式</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceOverallInterface.qml" line="148"/>
@@ -6167,7 +6197,7 @@ Used as identifying name for one of the elements in the interface</extracomment>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceOverallInterface.qml" line="157"/>
       <source>Note: Any change here will take effect next time PhotoQt is started.</source>
-      <translation type="unfinished">Note: Any change here will take effect next time PhotoQt is started.</translation>
+      <translation>重启PhotoQt以应用更改。</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceOverallInterface.qml" line="181"/>
@@ -6274,67 +6304,67 @@ Used as identifying name for one of the elements in the interface</extracomment>
       <translation type="unfinished">above everything else</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="354"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="358"/>
       <source>(a right click on an entry shows more options)</source>
       <translation type="unfinished">(a right click on an entry shows more options)</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="380"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="384"/>
       <source>previous image</source>
       <extracomment>Please keep short!</extracomment>
       <translation type="unfinished">previous image</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="382"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="386"/>
       <source>next image</source>
       <extracomment>Please keep short!</extracomment>
       <translation type="unfinished">next image</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="384"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="388"/>
       <source>main menu</source>
       <extracomment>Please keep short!</extracomment>
       <translation type="unfinished">main menu</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="386"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="390"/>
       <source>keep window on top</source>
       <extracomment>Please keep short!</extracomment>
       <translation type="unfinished">keep window on top</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="388"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="392"/>
       <source>toggle fullscreen</source>
       <extracomment>Please keep short!</extracomment>
       <translation type="unfinished">toggle fullscreen</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="390"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="394"/>
       <source>minimize window</source>
       <extracomment>Please keep short!</extracomment>
       <translation type="unfinished">minimize window</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="392"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="396"/>
       <source>maximize window</source>
       <extracomment>Please keep short!</extracomment>
       <translation type="unfinished">maximize window</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="425"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="429"/>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="383"/>
       <source>Size:</source>
       <translation type="unfinished">Size:</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="439"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="445"/>
       <source>Color scheme of buttons follows accent color</source>
       <extracomment>These buttons are the WINDOW BUTTONS specifically!</extracomment>
       <translation type="unfinished">Color scheme of buttons follows accent color</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="337"/>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="480"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="339"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="486"/>
       <source>keep always visible</source>
       <extracomment>visibility status of the status information
 ----------
@@ -6342,8 +6372,8 @@ visibility status of the window buttons</extracomment>
       <translation type="unfinished">keep always visible</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="345"/>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="488"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="347"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="494"/>
       <source>only show with any cursor move</source>
       <extracomment>visibility status of the status information
 ----------
@@ -6351,8 +6381,8 @@ visibility status of the window buttons</extracomment>
       <translation type="unfinished">only show with any cursor move</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="353"/>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="496"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="355"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="502"/>
       <source>only show when cursor near top edge</source>
       <extracomment>visibility status of the status information
 ----------
@@ -6360,8 +6390,8 @@ visibility status of the window buttons</extracomment>
       <translation type="unfinished">only show when cursor near top edge</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="362"/>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="505"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceStatusInfo.qml" line="364"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceWindowButtons.qml" line="511"/>
       <source>hide again after timeout:</source>
       <translation type="unfinished">hide again after timeout:</translation>
     </message>
@@ -6482,7 +6512,7 @@ visibility status of the window buttons</extracomment>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceNotification.qml" line="70"/>
       <source>top</source>
       <extracomment>Vertical position of the integrated notification popup. Please keep short!</extracomment>
-      <translation type="unfinished">top</translation>
+      <translation>上</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceNotification.qml" line="78"/>
@@ -6491,25 +6521,25 @@ visibility status of the window buttons</extracomment>
       <extracomment>Vertical position of the integrated notification popup. Please keep short!
 ----------
 Horizontal position of the integrated notification popup. Please keep short!</extracomment>
-      <translation type="unfinished">center</translation>
+      <translation>中</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceNotification.qml" line="86"/>
       <source>bottom</source>
       <extracomment>Vertical position of the integrated notification popup. Please keep short!</extracomment>
-      <translation type="unfinished">bottom</translation>
+      <translation>下</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceNotification.qml" line="98"/>
       <source>left</source>
       <extracomment>Horizontal position of the integrated notification popup. Please keep short!</extracomment>
-      <translation type="unfinished">left</translation>
+      <translation>左</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceNotification.qml" line="110"/>
       <source>right</source>
       <extracomment>Horizontal position of the integrated notification popup. Please keep short!</extracomment>
-      <translation type="unfinished">right</translation>
+      <translation>右</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceNotification.qml" line="130"/>
@@ -6530,7 +6560,7 @@ Horizontal position of the integrated notification popup. Please keep short!</ex
       <translation type="unfinished">Distance from edge:</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceNotification.qml" line="327"/>
+      <location filename="../qml/settingsmanager/interface/PQSettingsInterfaceNotification.qml" line="329"/>
       <source>try to show native notification</source>
       <translation type="unfinished">try to show native notification</translation>
     </message>
@@ -6678,17 +6708,17 @@ Name of shortcut action</extracomment>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="166"/>
       <source>Hidden files</source>
       <extracomment>Settings title</extracomment>
-      <translation type="unfinished">Hidden files</translation>
+      <translation>隐藏文件</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="168"/>
       <source>Hidden files and folders are by default not included in the list of files.</source>
-      <translation type="unfinished">Hidden files and folders are by default not included in the list of files.</translation>
+      <translation>默认情况下，隐藏的目录和文件不会显示在文件列表中。</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="175"/>
       <source>Show hidden files/folders</source>
-      <translation type="unfinished">Show hidden files/folders</translation>
+      <translation>显示隐藏的目录和文件</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="192"/>
@@ -6794,88 +6824,88 @@ Name of shortcut action</extracomment>
     </message>
     <message>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="375"/>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="567"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="571"/>
       <source>Scale and crop thumbnails</source>
       <translation type="unfinished">Scale and crop thumbnails</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="439"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="441"/>
       <source>The empty space between the different thumbnails.</source>
       <translation type="unfinished">The empty space between the different thumbnails.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="465"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="469"/>
       <source>Filename labels</source>
       <extracomment>Settings title</extracomment>
       <translation type="unfinished">Filename labels</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="467"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="471"/>
       <source>Whether to show labels with filenames on top of the thumbnails. Labels for folders are always shown</source>
       <translation type="unfinished">Whether to show labels with filenames on top of the thumbnails. Labels for folders are always shown</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="475"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="479"/>
       <source>filename labels in grid view</source>
       <translation type="unfinished">filename labels in grid view</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="483"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="487"/>
       <source>filename labels in masonry view</source>
       <translation type="unfinished">filename labels in masonry view</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="500"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="504"/>
       <source>When hovering over a folder PhotoQt can give a preview of that folder by iterating through thumbnails of its content. Additionally, the timeout before changing the thumbnail and whether to loop around can be adjusted. Enabling the auto load setting preloads the first thumbnail when the parent folder is opened.</source>
       <translation type="unfinished">When hovering over a folder PhotoQt can give a preview of that folder by iterating through thumbnails of its content. Additionally, the timeout before changing the thumbnail and whether to loop around can be adjusted. Enabling the auto load setting preloads the first thumbnail when the parent folder is opened.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="507"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="511"/>
       <source>Enable folder thumbnails</source>
       <translation type="unfinished">Enable folder thumbnails</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="529"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="533"/>
       <source>Loop through content</source>
       <translation type="unfinished">Loop through content</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="544"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="548"/>
       <source>Timeout:</source>
       <translation type="unfinished">Timeout:</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="560"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="564"/>
       <source>Auto-load first thumbnail</source>
       <translation type="unfinished">Auto-load first thumbnail</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="591"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="595"/>
       <source>The preview refers to the larger preview of a file shown behind the list of all files and folders. Various properties of that preview can be adjusted.</source>
       <translation type="unfinished">The preview refers to the larger preview of a file shown behind the list of all files and folders. Various properties of that preview can be adjusted.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="598"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="602"/>
       <source>Show preview</source>
       <translation type="unfinished">Show preview</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="628"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="622"/>
       <source>color intensity:</source>
       <translation type="unfinished">color intensity:</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="640"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="637"/>
       <source>Blur the preview</source>
       <translation type="unfinished">Blur the preview</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="647"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="645"/>
       <source>Mute its colors</source>
       <translation type="unfinished">Mute its colors</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="654"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherFileDialog.qml" line="653"/>
       <source>Higher resolution</source>
       <translation type="unfinished">Higher resolution</translation>
     </message>
@@ -6900,74 +6930,74 @@ Name of shortcut action</extracomment>
       <translation type="unfinished">This determines how long PhotoQt waits before switching to the next image in the list.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="177"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="178"/>
       <source>interval:</source>
       <translation type="unfinished">interval:</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="196"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="199"/>
       <source>When the end of the image list has been reached PhotoQt can go to the first image and keep going.</source>
       <translation type="unfinished">When the end of the image list has been reached PhotoQt can go to the first image and keep going.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="203"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="206"/>
       <source>loop</source>
       <translation type="unfinished">loop</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="221"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="224"/>
       <source>The images can either be shown in their normal or a randomly shuffled order.</source>
       <translation type="unfinished">The images can either be shown in their normal or a randomly shuffled order.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="228"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="231"/>
       <source>shuffle</source>
       <translation type="unfinished">shuffle</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="242"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="245"/>
       <source>Status info and window buttons</source>
       <extracomment>Settings title</extracomment>
       <translation type="unfinished">Status info and window buttons</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="244"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="247"/>
       <source>The status info and the window buttons can either remain visible or be hidden during slideshows.</source>
       <translation type="unfinished">The status info and the window buttons can either remain visible or be hidden during slideshows.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="251"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="254"/>
       <source>hide status info</source>
       <translation type="unfinished">hide status info</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="258"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="261"/>
       <source>hide window buttons</source>
       <translation type="unfinished">hide window buttons</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="277"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="280"/>
       <source>When starting a slideshow PhotoQt can also include images in subfolders.</source>
       <translation type="unfinished">When starting a slideshow PhotoQt can also include images in subfolders.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="284"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="287"/>
       <source>include subfolders</source>
       <translation type="unfinished">include subfolders</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="300"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="303"/>
       <source>Music files</source>
       <extracomment>Settings title</extracomment>
       <translation type="unfinished">Music files</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="302"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="305"/>
       <source>PhotoQt can play some background music while a slideshow is running. You can select an individual file or multiple files. PhotoQt will restart from the beginning once the end is reached. During videos the volume of the music can optionally be reduced.</source>
       <translation type="unfinished">PhotoQt can play some background music while a slideshow is running. You can select an individual file or multiple files. PhotoQt will restart from the beginning once the end is reached. During videos the volume of the music can optionally be reduced.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="310"/>
+      <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="313"/>
       <source>enable music</source>
       <extracomment>Enable music to be played during slideshows</extracomment>
       <translation type="unfinished">enable music</translation>
@@ -6975,7 +7005,7 @@ Name of shortcut action</extracomment>
     <message>
       <location filename="../qml/settingsmanager/PQSettingsTabs.qml" line="523"/>
       <source>Extensions</source>
-      <translation type="unfinished">Extensions</translation>
+      <translation>扩展</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsExternalShortcuts.qml" line="55"/>
@@ -7600,7 +7630,7 @@ Name of shortcut action</extracomment>
       <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsExternalShortcuts.qml" line="458"/>
       <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsList.qml" line="741"/>
       <source>no key combination set</source>
-      <translation type="unfinished">no key combination set</translation>
+      <translation>未绑定</translation>
     </message>
     <message>
       <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsDuplicateShortcuts.qml" line="49"/>
@@ -7628,12 +7658,12 @@ Name of shortcut action</extracomment>
       <translation type="unfinished">reset after:</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsDuplicateShortcuts.qml" line="261"/>
+      <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsDuplicateShortcuts.qml" line="263"/>
       <source>click and drag to reorder</source>
       <translation type="unfinished">click and drag to reorder</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsDuplicateShortcuts.qml" line="178"/>
+      <location filename="../qml/settingsmanager/shortcuts/PQSettingsShortcutsDuplicateShortcuts.qml" line="180"/>
       <source>run all actions at once</source>
       <translation type="unfinished">run all actions at once</translation>
     </message>
@@ -7709,17 +7739,17 @@ Name of shortcut action</extracomment>
       <translation type="unfinished">A sibling of a file is the first file in a siling folder. That is the next/previous folder in the current parent folder. If there is none, PhotoQt can move up a certain number of levels and descend down a certain number of levels to find the sibling file. Setting the maximum levels down to 0 and maximum levels up to 1 restricts PhotoQt to only look for folders in its immediate parent and no further.</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/shortcuts/settings/PQSettingsShortcutsSiblingSettings.qml" line="62"/>
+      <location filename="../qml/settingsmanager/shortcuts/settings/PQSettingsShortcutsSiblingSettings.qml" line="63"/>
       <source>Maximum number of levels up:</source>
       <translation type="unfinished">Maximum number of levels up:</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/shortcuts/settings/PQSettingsShortcutsSiblingSettings.qml" line="79"/>
+      <location filename="../qml/settingsmanager/shortcuts/settings/PQSettingsShortcutsSiblingSettings.qml" line="83"/>
       <source>Maximum number of levels down:</source>
       <translation type="unfinished">Maximum number of levels down:</translation>
     </message>
     <message>
-      <location filename="../qml/settingsmanager/shortcuts/settings/PQSettingsShortcutsSiblingSettings.qml" line="96"/>
+      <location filename="../qml/settingsmanager/shortcuts/settings/PQSettingsShortcutsSiblingSettings.qml" line="103"/>
       <source>Maximum number of iterations in total:</source>
       <translation type="unfinished">Maximum number of iterations in total:</translation>
     </message>
@@ -7976,7 +8006,7 @@ Name of shortcut action</extracomment>
       <translation>幻灯片</translation>
     </message>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="542"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="546"/>
       <source>Slideshow started.</source>
       <translation>幻灯片播放开始。</translation>
     </message>
@@ -7993,209 +8023,209 @@ Name of shortcut action</extracomment>
       <translation type="unfinished">interval</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="119"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="121"/>
       <source>animation</source>
       <extracomment>This is referring to the in/out animation of images during a slideshow</extracomment>
       <translation type="unfinished">animation</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="131"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="133"/>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="74"/>
       <source>Ken Burns effect</source>
       <extracomment>A special slideshow effect: https://en.wikipedia.org/wiki/Ken_Burns_effect</extracomment>
       <translation type="unfinished">Ken Burns effect</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="133"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="135"/>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="76"/>
       <source>opacity</source>
       <extracomment>This is referring to the in/out animation of images during slideshows</extracomment>
       <translation type="unfinished">opacity</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="135"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="137"/>
       <source>along x-axis</source>
       <extracomment>This is referring to the in/out animation of images during slideshows</extracomment>
       <translation type="unfinished">along x-axis</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="137"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="139"/>
       <source>along y-axis</source>
       <extracomment>This is referring to the in/out animation of images during slideshows</extracomment>
       <translation type="unfinished">along y-axis</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="139"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="141"/>
       <source>rotation</source>
       <extracomment>This is referring to the in/out animation of images</extracomment>
       <translation type="unfinished">rotation</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="141"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="143"/>
       <source>explosion</source>
       <extracomment>This is referring to the in/out animation of images</extracomment>
       <translation type="unfinished">explosion</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="143"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="145"/>
       <source>implosion</source>
       <extracomment>This is referring to the in/out animation of images</extracomment>
       <translation type="unfinished">implosion</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="145"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="147"/>
       <source>choose one at random</source>
       <extracomment>This is referring to the in/out animation of images</extracomment>
       <translation type="unfinished">choose one at random</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="163"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="165"/>
       <source>animation speed</source>
       <extracomment>The speed of transitioning from one image to another during slideshows</extracomment>
       <translation type="unfinished">animation speed</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="180"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="183"/>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="104"/>
       <source>slow</source>
       <extracomment>Used as in: slow animation</extracomment>
       <translation type="unfinished">slow</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="194"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="196"/>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="115"/>
       <source>immediately, without animation</source>
       <extracomment>This refers to a speed of transitioning from one image to another during slideshows</extracomment>
       <translation type="unfinished">immediately, without animation</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="197"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="199"/>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="118"/>
       <source>pretty fast animation</source>
       <extracomment>This refers to a speed of transitioning from one image to another during slideshows</extracomment>
       <translation type="unfinished">pretty fast animation</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="200"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="202"/>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="121"/>
       <source>not too fast and not too slow</source>
       <extracomment>This refers to a speed of transitioning from one image to another during slideshows</extracomment>
       <translation type="unfinished">not too fast and not too slow</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="203"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="205"/>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="124"/>
       <source>very slow animation</source>
       <extracomment>This refers to a speed of transitioning from one image to another during slideshows</extracomment>
       <translation type="unfinished">very slow animation</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="210"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="213"/>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="131"/>
       <source>fast</source>
       <extracomment>Used as in: fast animation</extracomment>
       <translation type="unfinished">fast</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="219"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="222"/>
       <location filename="../qml/settingsmanager/other/PQSettingsOtherSlideshow.qml" line="143"/>
       <source>current speed</source>
       <extracomment>This refers to the currently set speed of transitioning from one image to another during slideshows</extracomment>
       <translation type="unfinished">current speed</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="236"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="239"/>
       <source>looping</source>
       <translation type="unfinished">looping</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="249"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="252"/>
       <source>loop over all files</source>
       <extracomment>Loop over all images during slideshows</extracomment>
       <translation type="unfinished">loop over all files</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="265"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="268"/>
       <source>shuffle</source>
       <extracomment>during slideshows shuffle the order of all images</extracomment>
       <translation type="unfinished">shuffle</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="278"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="281"/>
       <source>shuffle all files</source>
       <extracomment>during slideshows shuffle the order of all images</extracomment>
       <translation type="unfinished">shuffle all files</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="294"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="297"/>
       <source>subfolders</source>
       <extracomment>also include images in subfolders during slideshows</extracomment>
       <translation type="unfinished">subfolders</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="307"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="310"/>
       <source>include images in subfolders</source>
       <extracomment>also include images in subfolders during slideshows</extracomment>
       <translation type="unfinished">include images in subfolders</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="324"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="327"/>
       <source>status info</source>
       <extracomment>What to do with the file details during slideshows</extracomment>
       <translation type="unfinished">status info</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="337"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="340"/>
       <source>hide status info during slideshow</source>
       <extracomment>What to do with the file details during slideshows</extracomment>
       <translation type="unfinished">hide status info during slideshow</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="354"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="357"/>
       <source>window buttons</source>
       <extracomment>What to do with the window buttons during slideshows</extracomment>
       <translation type="unfinished">window buttons</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="367"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="370"/>
       <source>hide window buttons during slideshow</source>
       <extracomment>What to do with the window buttons during slideshows</extracomment>
       <translation type="unfinished">hide window buttons during slideshow</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="384"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="387"/>
       <source>music</source>
       <extracomment>The music that is to be played during slideshows</extracomment>
       <translation type="unfinished">music</translation>
     </message>
     <message>
-      <location filename="../qml/actions/PQSlideshowSetup.qml" line="401"/>
+      <location filename="../qml/actions/PQSlideshowSetup.qml" line="404"/>
       <source>enable music</source>
       <extracomment>Enable music to be played during slideshows</extracomment>
       <translation type="unfinished">enable music</translation>
     </message>
     <message>
-      <location filename="../qml/ongoing/PQSlideshowControls.qml" line="145"/>
+      <location filename="../qml/ongoing/PQSlideshowControls.qml" line="160"/>
       <source>Click to go to the previous image</source>
       <translation type="unfinished">Click to go to the previous image</translation>
     </message>
     <message>
-      <location filename="../qml/ongoing/PQSlideshowControls.qml" line="179"/>
+      <location filename="../qml/ongoing/PQSlideshowControls.qml" line="194"/>
       <source>Click to pause slideshow</source>
       <translation type="unfinished">Click to pause slideshow</translation>
     </message>
     <message>
-      <location filename="../qml/ongoing/PQSlideshowControls.qml" line="180"/>
+      <location filename="../qml/ongoing/PQSlideshowControls.qml" line="195"/>
       <source>Click to play slideshow</source>
       <translation type="unfinished">Click to play slideshow</translation>
     </message>
     <message>
-      <location filename="../qml/ongoing/PQSlideshowControls.qml" line="215"/>
+      <location filename="../qml/ongoing/PQSlideshowControls.qml" line="230"/>
       <source>Click to go to the next image</source>
       <translation type="unfinished">Click to go to the next image</translation>
     </message>
     <message>
-      <location filename="../qml/ongoing/PQSlideshowControls.qml" line="247"/>
+      <location filename="../qml/ongoing/PQSlideshowControls.qml" line="262"/>
       <source>Click to exit slideshow</source>
       <translation type="unfinished">Click to exit slideshow</translation>
     </message>
@@ -8259,7 +8289,7 @@ Name of shortcut action</extracomment>
     </message>
     <message>
       <location filename="../qml/ongoing/modern/PQStatusInfoModern.qml" line="610"/>
-      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="337"/>
+      <location filename="../qml/other/integrated/PQFooterIntegrated.qml" line="342"/>
       <source>unknown color profile</source>
       <translation type="unfinished">unknown color profile</translation>
     </message>
@@ -8311,7 +8341,7 @@ Name of shortcut action</extracomment>
     <name>thumbnails</name>
     <message>
       <location filename="../qml/filedialog/parts/PQFileView.qml" line="267"/>
-      <location filename="../qml/ongoing/PQThumbnails.qml" line="825"/>
+      <location filename="../qml/ongoing/PQThumbnails.qml" line="850"/>
       <source>Reload thumbnail</source>
       <translation type="unfinished">Reload thumbnail</translation>
     </message>
@@ -8321,12 +8351,12 @@ Name of shortcut action</extracomment>
       <translation type="unfinished">No file loaded</translation>
     </message>
     <message>
-      <location filename="../qml/ongoing/PQThumbnails.qml" line="606"/>
+      <location filename="../qml/ongoing/PQThumbnails.qml" line="631"/>
       <source>File size:</source>
       <translation type="unfinished">File size:</translation>
     </message>
     <message>
-      <location filename="../qml/ongoing/PQThumbnails.qml" line="607"/>
+      <location filename="../qml/ongoing/PQThumbnails.qml" line="632"/>
       <source>File type:</source>
       <translation type="unfinished">File type:</translation>
     </message>
@@ -8347,12 +8377,12 @@ Name of shortcut action</extracomment>
   <context>
     <name>unavailable</name>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="649"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="653"/>
       <source>Feature unavailable</source>
       <translation>功能不可用</translation>
     </message>
     <message>
-      <location filename="../qml/other/PQShortcuts.qml" line="649"/>
+      <location filename="../qml/other/PQShortcuts.qml" line="653"/>
       <source>Photo spheres are not supported by this build of PhotoQt.</source>
       <translation>当前的 PhotoQt 版本不支持全景模式。</translation>
     </message>
@@ -8383,7 +8413,7 @@ Name of shortcut action</extracomment>
     <message>
       <location filename="../cplusplus/other/startuphandler/pqc_wizard.cpp" line="96"/>
       <source>Start PhotoQt</source>
-      <translation type="unfinished">Start PhotoQt</translation>
+      <translation>启动 PhotoQt</translation>
     </message>
     <message>
       <location filename="../cplusplus/other/startuphandler/pqc_wizard.cpp" line="130"/>
@@ -8404,7 +8434,7 @@ Name of shortcut action</extracomment>
     <message>
       <location filename="../cplusplus/other/startuphandler/pqc_wizard.cpp" line="217"/>
       <source>No issues were found.</source>
-      <translation type="unfinished">No issues were found.</translation>
+      <translation>未发现任何问题。</translation>
     </message>
     <message>
       <location filename="../cplusplus/other/startuphandler/pqc_wizard.cpp" line="253"/>
