@@ -283,7 +283,7 @@ int main(int argc, char **argv) {
 
     // Initialise Magick as early as possible
     // this needs to happen BEFORE startup check as this might call into Magick
-    Magick::MagickPlusPlusGenesis genesis(*argv);
+    Magick::InitializeMagick(*argv);
 #endif
 
 #ifdef PQMDEVIL
@@ -302,7 +302,7 @@ int main(int argc, char **argv) {
 
     QObject::connect(&app, &QCoreApplication::aboutToQuit, []() {
 
-        PQCFileFolderModelCPP::get().advancedSortMainViewCANCEL();
+        Q_EMIT PQCFileFolderModelCPP::get().advancedSortMainViewCANCEL();
 
         if(PQCFileFolderModelCPP::get().getCurrentIndex() > -1 && PQCSettingsCPP::get().getInterfaceRememberLastImage())
             PQCScriptsConfig::get().setLastLoadedImage(PQCFileFolderModelCPP::get().getCurrentFile());
@@ -408,6 +408,10 @@ int main(int argc, char **argv) {
 
 #ifdef PQMLIBVIPS
     vips_shutdown();
+#endif
+
+#if defined(PQMGRAPHICSMAGICK) || defined(PQMIMAGEMAGICK)
+    Magick::TerminateMagick();
 #endif
 
     return currentExitCode;
