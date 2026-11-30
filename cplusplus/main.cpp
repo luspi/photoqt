@@ -277,7 +277,7 @@ int main(int argc, char **argv) {
 
     QDir mt(QString("%1/magick-temp/").arg(PQCConfigFiles::get().CACHE_DIR()));
     if(mt.mkdir(mt.absolutePath()))
-        qputenv("MAGICK_TEMPORARY_PATH", mt.absolutePath().toStdString());
+        qputenv("MAGICK_TEMPORARY_PATH", mt.absolutePath().toLocal8Bit());
     else
         qWarning() << "Unable to set custom temporary folder for ImageMagick:" << mt.absolutePath();
 
