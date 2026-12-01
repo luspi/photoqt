@@ -510,9 +510,8 @@ ApplicationWindow {
             if(PQCSettings.interfaceTrayIconHideReset)
                 PQCNotify.resetSessionData()
             PQCConstants.photoQtShuttingDown = false
-        } else {
-            close.accepted = true
         }
+
     }
 
     /*************************************************/
