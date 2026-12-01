@@ -410,8 +410,10 @@ int main(int argc, char **argv) {
     vips_shutdown();
 #endif
 
-#if defined(PQMGRAPHICSMAGICK) || defined(PQMIMAGEMAGICK)
+#if defined(PQMIMAGEMAGICK)
     Magick::TerminateMagick();
+#elif defined(PQMGRAPHICSMAGICK)
+    MagickLib::DestroyMagick();
 #endif
 
     return currentExitCode;
