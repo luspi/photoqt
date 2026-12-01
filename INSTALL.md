@@ -35,6 +35,7 @@ Other dependencies that are needed by default, but can be disabled via CMake:
 - [Python](https://www.python.org/) (incl. [pychromecast](https://pypi.org/project/PyChromecast/) package)
 - [ZXing-C++](https://github.com/zxing-cpp/zxing-cpp/)
 - [LittleCMS](https://littlecms.com/)
+- [OpenSlide](https://openslide.org/)
 
 Dependencies that are disabled by default, but can be enabled via CMake:
 
@@ -130,12 +131,12 @@ The following dependencies are recommended but can be disabled through CMake if 
 5. [ImageMagick](https://imagemagick.org)
 6. [LibRaw](https://www.libraw.org)
 7. [pugixml](https://pugixml.org)
-8. [Poppler](https://poppler.freedesktop.org) (can be replaced by QtPDF)
-9. [FreeImage](https://freeimage.sourceforge.io)
-10. [DevIL](http://openil.sourceforge.net)
-11. [ZXing-C++](https://github.com/zxing-cpp/zxing-cpp/)
-12. [LittleCMS](https://littlecms.com/)
-13. [libsai](https://github.com/Wunkolo/libsai)
+8. [FreeImage](https://freeimage.sourceforge.io)
+9. [DevIL](http://openil.sourceforge.net)
+10. [ZXing-C++](https://github.com/zxing-cpp/zxing-cpp/)
+11. [LittleCMS](https://littlecms.com/)
+12. [libsai](https://github.com/Wunkolo/libsai)
+13. [OpenSlide](https://openslide.org/)
 
 One easy way to get many of the dependencies is by taking advantage of [vcpkg](https://vcpkg.io/). A sample `vcpkg.conf` can be found in the `windows/` subfolder.
 

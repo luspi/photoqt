@@ -89,6 +89,9 @@
         <keyword>cbr</keyword>
         <keyword>cbt</keyword>
         <keyword>sai</keyword>
+        <keyword>openslide</keyword>
+        <keyword>whole-slide</keyword>
+        <keyword>virtual slide</keyword>
     </keywords>
     <content_rating type="oars-1.0">
         <content_attribute id="violence-cartoon">none</content_attribute>
@@ -113,6 +116,14 @@
         <content_attribute id="money-gambling">none</content_attribute>
     </content_rating>
     <releases>
+        <release version="5.5" date="2026-12-01">
+            <description>
+                <p>It's time for another release of PhotoQt. This one brings a few new additions (including support for new image formats), fixes a bunch of things both little and not so little, and offers various improvements all over the place.</p>
+            </description>
+            <url>
+                https://photoqt.org/news/photoqt-5.5
+            </url>
+        </release>
         <release version="5.4.1" date="2026-07-31">
             <description>
                 <p>About a month after the last release, this is a smaller bug fix release. With less available time to work on PhotoQt over the summer, this delivers the bug that have been fixed.</p>
