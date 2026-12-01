@@ -53,7 +53,7 @@ appimage:
     # skip for release:
     - rm -rf lang/
     # skip for release:
-    - git clone -b l10n_master https://gitlab.com/lspies/photoqt-lang
+    - git clone -b translations https://gitlab.com/lspies/photoqt-lang
     # skip for release:
     - mv photoqt-lang/localized lang
     - cd build/
