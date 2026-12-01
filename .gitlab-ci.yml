@@ -1,3 +1,5 @@
+################################################################################
+# This updates the localization files
 localization:
 
   image: ubuntu:noble
@@ -16,6 +18,8 @@ localization:
     - git diff-index --quiet HEAD || git commit -m "updating translation source files from CI"
     - git push origin master
 
+################################################################################
+# This builds an appimage of the latest snapshot for testing.
 appimage:
 
   image: ubuntu:noble
@@ -85,3 +89,117 @@ appimage:
     paths:
       - PhotoQt-nightly.AppImage
       - PhotoQt-nightly.AppImage.zsync
+
+################################################################################
+# these build deb files of the current snapshot using the same definition files as for the official PPA
+# the resulting deb is a valid installation file for that distro
+deb-noble:
+
+  image: ubuntu:noble
+
+  only:
+    - schedules
+
+  script:
+    - export DEBIAN_FRONTEND=noninteractive
+    - export DISTRO=noble
+    # update repos and install tools
+    - apt update && apt -y upgrade
+    - apt -y install git devscripts equivs
+    # get the latest translations
+    - rm -rf lang/
+    - git clone -b translations https://gitlab.com/lspies/photoqt-lang
+    - mv photoqt-lang/localized lang
+    - rm -rf photoqt-lang
+    # get the debian folder for the current release
+    - cd ..
+    - git clone https://gitlab.com/lspies/photoqt-debian
+    # figure out the current version number
+    - export PHOTOQT_VERSION=`head -1 photoqt-debian/$DISTRO/photoqt/debian/changelog | sed -E 's/^[^(]*\(([^-]+).*/\1/'`
+    # create the orig tar.gz file
+    - tar czf photoqt_"$PHOTOQT_VERSION".orig.tar.gz photoqt
+    - cp -r photoqt-debian/$DISTRO/photoqt/debian photoqt/
+    - cd photoqt/
+    # install dependencies
+    - mk-build-deps -i -r debian/control --tool "apt -y"
+    # create deb
+    - debuild -us -uc -b
+    - cp ../photoqt_*_amd64.deb .
+
+  artifacts:
+    paths:
+      - photoqt_*_amd64.deb
+
+deb-resolute:
+
+  image: ubuntu:resolute
+
+  only:
+    - schedules
+
+  script:
+    - export DEBIAN_FRONTEND=noninteractive
+    - export DISTRO=resolute
+    # update repos and install tools
+    - apt update && apt -y upgrade
+    - apt -y install git devscripts equivs
+    # get the latest translations
+    - rm -rf lang/
+    - git clone -b translations https://gitlab.com/lspies/photoqt-lang
+    - mv photoqt-lang/localized lang
+    - rm -rf photoqt-lang
+    # get the debian folder for the current release
+    - cd ..
+    - git clone https://gitlab.com/lspies/photoqt-debian
+    # figure out the current version number
+    - export PHOTOQT_VERSION=`head -1 photoqt-debian/$DISTRO/photoqt/debian/changelog | sed -E 's/^[^(]*\(([^-]+).*/\1/'`
+    # create the orig tar.gz file
+    - tar czf photoqt_"$PHOTOQT_VERSION".orig.tar.gz photoqt
+    - cp -r photoqt-debian/$DISTRO/photoqt/debian photoqt/
+    - cd photoqt/
+    # install dependencies
+    - mk-build-deps -i -r debian/control --tool "apt -y"
+    # create deb
+    - debuild -us -uc -b
+    - cp ../photoqt_*_amd64.deb .
+
+  artifacts:
+    paths:
+      - photoqt_*_amd64.deb
+
+deb-stonking:
+
+  image: ubuntu:stonking
+
+  only:
+    - schedules
+
+  script:
+    - export DEBIAN_FRONTEND=noninteractive
+    - export DISTRO=stonking
+    # update repos and install tools
+    - apt update && apt -y upgrade
+    - apt -y install git devscripts equivs
+    # get the latest translations
+    - rm -rf lang/
+    - git clone -b translations https://gitlab.com/lspies/photoqt-lang
+    - mv photoqt-lang/localized lang
+    - rm -rf photoqt-lang
+    # get the debian folder for the current release
+    - cd ..
+    - git clone https://gitlab.com/lspies/photoqt-debian
+    # figure out the current version number
+    - export PHOTOQT_VERSION=`head -1 photoqt-debian/$DISTRO/photoqt/debian/changelog | sed -E 's/^[^(]*\(([^-]+).*/\1/'`
+    # create the orig tar.gz file
+    - tar czf photoqt_"$PHOTOQT_VERSION".orig.tar.gz photoqt
+    - cp -r photoqt-debian/$DISTRO/photoqt/debian photoqt/
+    - cd photoqt/
+    # install dependencies
+    - mk-build-deps -i -r debian/control --tool "apt -y"
+    # create deb
+    - debuild -us -uc -b
+    - cp ../photoqt_*_amd64.deb .
+
+  artifacts:
+    paths:
+      - photoqt_*_amd64.deb
