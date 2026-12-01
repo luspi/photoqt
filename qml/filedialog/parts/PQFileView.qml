@@ -507,14 +507,14 @@ Item {
                         n = 1
                 }
 
-                ret = "<big><b>" + currentFile + "</b></big><br><br>" +
+                ret = "<big><b>" + PQCScriptsFilesPaths.createTooltipFilename(currentFile) + "</b></big><br><br>" +
                         "<b>"+(numberFilesInsideFolder===0 ? "" : (qsTranslate("filedialog", "# images")+":</b><br>" + numberFilesInsideFolder + "<br>")) +
                         "<b>"+qsTranslate("filedialog", "Date:")+"</b><br>" + fmodi.toLocaleDateString() + "<br>" +
                         "<b>"+qsTranslate("filedialog", "Time:")+"</b><br>" + fmodi.toLocaleTimeString()
 
             } else {
 
-                ret = "<big><b>" + currentFile + "</b></big><br><br>" +
+                ret = "<big><b>" + PQCScriptsFilesPaths.createTooltipFilename(currentFile) + "</b></big><br><br>" +
                         "<b>"+qsTranslate("filedialog", "File size:")+"</b><br>" + (fileInfo==="" ? "---" : fileInfo) + "<br>" +
                         "<b>"+qsTranslate("filedialog", "File type:")+"</b><br>" + ftype + "<br>" +
                         "<b>"+qsTranslate("filedialog", "Date:")+"</b><br>" + fmodi.toLocaleDateString() + "<br>" +
