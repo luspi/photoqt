@@ -203,3 +203,40 @@ deb-stonking:
   artifacts:
     paths:
       - photoqt_*_amd64.deb
+
+################################################################################
+# These recipes test a few different configurations
+
+# basic configuration, everything disabled
+build-basic:
+
+  image: ubuntu:noble
+
+  only: schedules
+
+  script:
+    - export DEBIAN_FRONTEND=noninteractive
+    - apt update && apt -y upgrade
+    - apt -y install git build-essential libgl1-mesa-dev cmake wget extra-cmake-modules apt-transport-https curl software-properties-common wget file libxkbcommon-x11-0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-randr0 libxcb-render-util0 libxcb-sync1 libxcb-xfixes0 libxcb-shape0 libx11-xcb1 libfreetype6 libfontconfig1 libdbus-1-3 libglib2.0-0t64 make g++ cmake extra-cmake-modules libxcb-cursor0 libfbclient2 qt6-base-dev qt6-quick3d-dev qt6-declarative-dev qt6-multimedia-dev qt6-tools-dev qt6-svg-dev
+    - cd build/
+    - cmake .. -DWITH_IMAGEMAGICK=OFF -DWITH_GRAPHICSMAGICK=OFF -DWITH_LIBRAW=OFF -DWITH_DEVIL=OFF -DWITH_POPPLER=OFF -DWITH_QTPDF=OFF -DWITH_LIBARCHIVE=OFF -DWITH_VIDEO_QT=OFF -DWITH_VIDEO_MPV=OFF -DWITH_LIBVIPS=OFF -DWITH_RESVG=OFF -DWITH_LIBSAI=OFF -DWITH_OPENSLIDE=OFF -DWITH_EXTENSIONS_SUPPORT=OFF -DWITH_EXIV2=OFF -DWITH_EXIV2_ENABLE_BMFF=OFF -DWITH_ZXING=OFF -DWITH_CHROMECAST=OFF -DWITH_LOCATION=OFF -DWITH_LCMS2=OFF -DWITH_MOTIONPHOTO=OFF -DWITH_PHOTOSPHERE=OFF -DWITH_PUGIXML=OFF -DWITH_FFMPEGTHUMBNAILER=OFF -DWITH_WAYLANDSPECIFIC=OFF -DWITH_JPEG2000_WORKAROUNDS=OFF -DWITH_ADAPTSOURCE=ON
+    - make -j$(nproc)
+
+# basic configuration with:
+# - graphicsmagick instead of imagemagick
+# - pugixml instead of qt6 xml
+# - poppler instead of QtPdf
+# - video mpv instead of qt video
+build-basic:
+
+  image: ubuntu:resolute
+
+  only: schedules
+
+  script:
+    - export DEBIAN_FRONTEND=noninteractive
+    - apt update && apt -y upgrade
+    - apt -y install git build-essential libgl1-mesa-dev cmake wget extra-cmake-modules apt-transport-https curl software-properties-common wget file libxkbcommon-x11-0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-randr0 libxcb-render-util0 libxcb-sync1 libxcb-xfixes0 libxcb-shape0 libx11-xcb1 libfreetype6 libfontconfig1 libdbus-1-3 libglib2.0-0t64 make g++ cmake extra-cmake-modules libxcb-cursor0 libfbclient2 qt6-base-dev qt6-quick3d-dev qt6-declarative-dev qt6-multimedia-dev qt6-tools-dev libgraphicsmagick++1-dev libpugixml-dev libpoppler-qt6-dev libmpv-dev qt6-svg-dev
+    - cd build/
+    - cmake .. -DWITH_IMAGEMAGICK=OFF -DWITH_GRAPHICSMAGICK=ON -DWITH_LIBRAW=OFF -DWITH_DEVIL=OFF -DWITH_POPPLER=ON -DWITH_QTPDF=OFF -DWITH_LIBARCHIVE=OFF -DWITH_VIDEO_QT=OFF -DWITH_VIDEO_MPV=ON -DWITH_LIBVIPS=OFF -DWITH_RESVG=OFF -DWITH_LIBSAI=OFF -DWITH_OPENSLIDE=OFF -DWITH_EXTENSIONS_SUPPORT=OFF -DWITH_EXIV2=OFF -DWITH_EXIV2_ENABLE_BMFF=OFF -DWITH_ZXING=OFF -DWITH_CHROMECAST=OFF -DWITH_LOCATION=OFF -DWITH_LCMS2=OFF -DWITH_MOTIONPHOTO=OFF -DWITH_PHOTOSPHERE=OFF -DWITH_PUGIXML=ON -DWITH_FFMPEGTHUMBNAILER=OFF -DWITH_WAYLANDSPECIFIC=OFF -DWITH_JPEG2000_WORKAROUNDS=OFF
+    - make -j$(nproc)
