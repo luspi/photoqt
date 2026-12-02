@@ -4,8 +4,8 @@ localization:
 
   image: ubuntu:noble
 
-  only:
-    - schedules
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "schedule"
 
   script:
     - export DEBIAN_FRONTEND=noninteractive
@@ -24,8 +24,9 @@ appimage:
 
   image: ubuntu:noble
 
-  only:
-    - schedules
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_PIPELINE_SOURCE == "schedule"
 
   script:
     # start of appimage recipe
@@ -97,8 +98,9 @@ deb-noble:
 
   image: ubuntu:noble
 
-  only:
-    - schedules
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_PIPELINE_SOURCE == "schedule"
 
   script:
     - export DEBIAN_FRONTEND=noninteractive
@@ -134,8 +136,9 @@ deb-resolute:
 
   image: ubuntu:resolute
 
-  only:
-    - schedules
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_PIPELINE_SOURCE == "schedule"
 
   script:
     - export DEBIAN_FRONTEND=noninteractive
@@ -171,8 +174,9 @@ deb-stonking:
 
   image: ubuntu:stonking
 
-  only:
-    - schedules
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_PIPELINE_SOURCE == "schedule"
 
   script:
     - export DEBIAN_FRONTEND=noninteractive
@@ -212,7 +216,9 @@ build-basic:
 
   image: ubuntu:noble
 
-  only: schedules
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_PIPELINE_SOURCE == "schedule"
 
   script:
     - export DEBIAN_FRONTEND=noninteractive
@@ -231,7 +237,9 @@ build-basic:
 
   image: ubuntu:resolute
 
-  only: schedules
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_PIPELINE_SOURCE == "schedule"
 
   script:
     - export DEBIAN_FRONTEND=noninteractive
