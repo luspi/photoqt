@@ -233,7 +233,7 @@ build-basic:
 # - pugixml instead of qt6 xml
 # - poppler instead of QtPdf
 # - video mpv instead of qt video
-build-basic:
+build-alternatives:
 
   image: ubuntu:resolute
 
