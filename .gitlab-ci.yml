@@ -115,12 +115,12 @@ deb-noble:
     - rm -rf photoqt-lang
     # get the debian folder for the current release
     - cd ..
-    - git clone https://gitlab.com/lspies/photoqt-debian
+    - git clone https://gitlab.com/lspies/debian-files
     # figure out the current version number
-    - export PHOTOQT_VERSION=`head -1 photoqt-debian/$DISTRO/photoqt/debian/changelog | sed -E 's/^[^(]*\(([^-]+).*/\1/'`
+    - export PHOTOQT_VERSION=`head -1 debian-files/photoqt/$DISTRO/changelog | sed -E 's/^[^(]*\(([^-]+).*/\1/'`
     # create the orig tar.gz file
     - tar czf photoqt_"$PHOTOQT_VERSION".orig.tar.gz photoqt
-    - cp -r photoqt-debian/$DISTRO/photoqt/debian photoqt/
+    - cp -r debian-files/photoqt/$DISTRO/ photoqt/debian/
     - cd photoqt/
     # install dependencies
     - mk-build-deps -i -r debian/control --tool "apt -y"
@@ -153,12 +153,12 @@ deb-resolute:
     - rm -rf photoqt-lang
     # get the debian folder for the current release
     - cd ..
-    - git clone https://gitlab.com/lspies/photoqt-debian
+    - git clone https://gitlab.com/lspies/debian-files
     # figure out the current version number
-    - export PHOTOQT_VERSION=`head -1 photoqt-debian/$DISTRO/photoqt/debian/changelog | sed -E 's/^[^(]*\(([^-]+).*/\1/'`
+    - export PHOTOQT_VERSION=`head -1 debian-files/photoqt/$DISTRO/changelog | sed -E 's/^[^(]*\(([^-]+).*/\1/'`
     # create the orig tar.gz file
     - tar czf photoqt_"$PHOTOQT_VERSION".orig.tar.gz photoqt
-    - cp -r photoqt-debian/$DISTRO/photoqt/debian photoqt/
+    - cp -r debian-files/photoqt/$DISTRO photoqt/debian/
     - cd photoqt/
     # install dependencies
     - mk-build-deps -i -r debian/control --tool "apt -y"
@@ -191,12 +191,12 @@ deb-stonking:
     - rm -rf photoqt-lang
     # get the debian folder for the current release
     - cd ..
-    - git clone https://gitlab.com/lspies/photoqt-debian
+    - git clone https://gitlab.com/lspies/debian-files
     # figure out the current version number
-    - export PHOTOQT_VERSION=`head -1 photoqt-debian/$DISTRO/photoqt/debian/changelog | sed -E 's/^[^(]*\(([^-]+).*/\1/'`
+    - export PHOTOQT_VERSION=`head -1 debian-files/photoqt/$DISTRO/changelog | sed -E 's/^[^(]*\(([^-]+).*/\1/'`
     # create the orig tar.gz file
     - tar czf photoqt_"$PHOTOQT_VERSION".orig.tar.gz photoqt
-    - cp -r photoqt-debian/$DISTRO/photoqt/debian photoqt/
+    - cp -r debian-files/photoqt/$DISTRO photoqt/debian/
     - cd photoqt/
     # install dependencies
     - mk-build-deps -i -r debian/control --tool "apt -y"
